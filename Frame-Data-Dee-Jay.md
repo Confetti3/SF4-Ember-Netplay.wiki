@@ -134,4 +134,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

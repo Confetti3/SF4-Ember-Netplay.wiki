@@ -73,10 +73,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Spiral Arrow MK<br>`236+MK` | 7 | 19 | 19 | KD | -17° |  | 44 | - | 21 |
 | Spiral Arrow HK<br>`236+HK` | 7 | 19 | 19 | KD | -10° |  | 44 | - | 21 |
 | EX Spiral Arrow<br>`236+KK` | 7 | 19 | 19 | KD | -10° | Inv 1-25 projectile | 44 | - | 21 |
-| Cannon Spike LK<br>`623+LK` | 5 | 1 | - | - | - | No hit · Inv 1-4 full, 5 throw | - | - | - |
-| Cannon Spike MK<br>`623+MK` | 5 | 1 | - | - | - | No hit · Inv 1-5 full | - | - | - |
-| Cannon Spike HK<br>`623+HK` | 5 | 1 | - | - | - | No hit · Inv 1-5 full | - | - | - |
-| EX Cannon Spike<br>`623+KK` | 5 | 1 | - | - | - | No hit · Inv 1-5 full | - | - | - |
+| Cannon Spike LK<br>`623+LK` | 5 | 1 | 50 | KD | -34 | Inv 1-4 full, 5 throw · Land 16 | 55 | - | 17 |
+| Cannon Spike MK<br>`623+MK` | 5 | 1 | 50 | KD | -34 | Inv 1-5 full · Land 16 | 55 | - | 17 |
+| Cannon Spike HK<br>`623+HK` | 5 | 1 | 50 | KD | -34 | Inv 1-5 full · Land 16 | 55 | - | 17 |
+| EX Cannon Spike<br>`623+KK` | 5 | 1 | 50 | KD | -30 | Inv 1-5 full · Land 16 | 55 | - | 21 |
 | Quick Spin Knuckle LP<br>`63214+LP` | 35 | 11 | 9 | KD | +4° | Inv 1 strike+projectile | 54 | - | 21 |
 | Quick Spin Knuckle MP<br>`63214+MP` | 33 | 11 | 10 | KD | +3 | Whiffs cr. · Inv 1 strike+projectile | 53 | - | 21 |
 | Quick Spin Knuckle HP<br>`63214+HP` | 36 | 11 | 10 | KD | +3 | Whiffs cr. · Inv 1 strike+projectile · Land 32 | 56 | - | 21 |
@@ -91,9 +91,9 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Spin Drive Smasher<br>`236236+LK` | 1+5 | 18(3)4(2)2(11)1 | - | - | - | No hit · Inv 1-6 full | - | - | - |
-| Spin Drive Smasher<br>`236236+MK` | 1+5 | 18(3)4(2)2(11)1 | - | - | - | No hit · Inv 1-6 full | - | - | - |
-| Spin Drive Smasher<br>`236236+HK` | 1+5 | 18(3)4(2)2(11)1 | - | - | - | No hit · Inv 1-6 full | - | - | - |
+| Spin Drive Smasher<br>`236236+LK` | 1+5 | 18(3)4(2)2(11)1 | 55 | - | -35 | Inv 1-6 full · Land 21 | 101 | - | 21 |
+| Spin Drive Smasher<br>`236236+MK` | 1+5 | 18(3)4(2)2(11)1 | 55 | - | -35 | Inv 1-6 full · Land 21 | 101 | - | 21 |
+| Spin Drive Smasher<br>`236236+HK` | 1+5 | 18(3)4(2)2(11)1 | 55 | - | -35 | Inv 1-6 full · Land 21 | 101 | - | 21 |
 
 ## Ultra 1
 
@@ -116,4 +116,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

@@ -88,10 +88,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Tiger Uppercut MK<br>`623+MK` | 7 | 16 | 17 | KD | -13 | Land 14 | 39 | - | 18 |
 | Tiger Uppercut HK<br>`623+HK` | 7 | 14 | 24 | KD | -18 | Land 16 | 44 | - | 18 |
 | EX Tiger Knee Crush<br>`623+KK` | 7 | 15 | 13 | KD | -1 | Whiffs cr. · Land 10 | 34 | - | 18 |
-| Tiger Uppercut LP<br>`623+LP` | 5 | 8(30)×6 8 | - | - | - | No hit · Inv 1-5 full, 6-7 throw, 38-43 full, 44-45 throw, 76-81 full, 82-83 throw, 114-119 full, 120-121 throw, 152-157 full, 158-159 throw, 190-195 full, 196-197 throw, 228-233 full, 234-235 throw | - | - | - |
-| Tiger Uppercut MP<br>`623+MP` | 5 | 10(26)×6 10 | - | - | - | No hit · Inv 1-5 full, 6-7 throw, 36-41 full, 42-43 throw, 72-77 full, 78-79 throw, 108-113 full, 114-115 throw, 144-149 full, 150-151 throw, 180-185 full, 186-187 throw, 216-221 full, 222-223 throw | - | - | - |
-| Tiger Uppercut HP<br>`623+HP` | 5 | 12(29)×5 12 | - | - | - | No hit · Inv 1-5 full, 6-7 throw, 41-46 full, 47-48 throw, 82-87 full, 88-89 throw, 123-128 full, 129-130 throw, 164-169 full, 170-171 throw, 205-210 full, 211-212 throw | - | - | - |
-| EX Tiger Uppercut<br>`623+PP` | 5 | 13(29)×5 3 | - | - | - | No hit · Inv 1-11 full, 42-53 full, 84-95 full, 126-137 full, 168-179 full, 210-217 full | - | - | - |
+| Tiger Uppercut LP<br>`623+LP` | 5 | 8 | 44 | KD | -35 | Inv 1-5 full, 6-7 throw · Land 16 | 56 | - | 17 |
+| Tiger Uppercut MP<br>`623+MP` | 5 | 10 | 44 | KD | -37 | Inv 1-5 full, 6-7 throw · Land 16 | 58 | - | 17 |
+| Tiger Uppercut HP<br>`623+HP` | 5 | 12 | 43 | KD | -38 | Inv 1-5 full, 6-7 throw · Land 16 | 59 | - | 17 |
+| EX Tiger Uppercut<br>`623+PP` | 5 | 13 | 47 | KD | -34 | Whiffs cr. · Inv 1-11 full · Land 17 | 64 | - | 21 |
 | Angry Charge<br>`214214+K` | - | - | - | - | - | No hit · Inv 1 full | 14 | - | - |
 
 ## Super
@@ -142,4 +142,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

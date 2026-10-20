@@ -85,20 +85,16 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Sumo Headbutt MP<br>`[4]6+MP` | 9 | 1 | 33 | KD | -13 | Inv 1-9 projectile | 42 | - | 21 |
 | Sumo Headbutt HP<br>`[4]6+HP` | 8 | 1 | 36 | KD | -16 |  | 44 | - | 21 |
 | EX Sumo Headbutt<br>`[4]6+PP` | 8 | 1 | 29 | KD | -8 | Inv 1-8 full | 37 | - | 22 |
-| Sumo Smash LK<br>`[2]8+LK` | 14 | 10 hits ⁽ᵗ⁾ | - | - | - | No hit · Inv 1-12 full, 37-49 full, 74-86 full, 111-123 full, 148-160 full | - | - | - |
-| Sumo Smash MK<br>`[2]8+MK` | 14 | 10 hits ⁽ᵗ⁾ | - | - | - | No hit · Inv 1-13 full, 37-50 full, 74-87 full, 111-124 full, 148-161 full | - | - | - |
-| Sumo Smash HK<br>`[2]8+HK` | 14 | 10 hits ⁽ᵗ⁾ | - | - | - | No hit · Inv 1-12 full, 37-49 full, 74-86 full, 111-123 full, 148-160 full, 185-197 full | - | - | - |
-| EX Sumo Smash<br>`[2]8+KK` | 9 | 11 hits ⁽ᵗ⁾ | - | - | - | No hit · Inv 1-9 full, 32-41 full, 64-73 full, 96-105 full, 128-137 full, 160-169 full | - | - | - |
+| Sumo Smash LK<br>`[2]8+LK` | 14 | 7(14)6 | 18 | KD | -24 | Whiffs cr. · Inv 1-12 full | 58 | - | 21 |
+| Sumo Smash MK<br>`[2]8+MK` | 14 | 7(14)9 | 18 | KD | -4 | Whiffs cr. · Inv 1-13 full | 61 | - | 21 |
+| Sumo Smash HK<br>`[2]8+HK` | 14 | 7(14)15 | 18 | - | - | No hit · Inv 1-12 full | 67 | - | - |
+| EX Sumo Smash<br>`[2]8+KK` | 9 | 6(14)12 | 18 | KD | -4 | Whiffs cr. · Inv 1-9 full | 58 | - | 21 |
 
 Full active timing ⁽ᵗ⁾:
 
 - Hundred Hand Slap LP `5+LP(mash)`: `3(3)1(3)2(4)1(3)1(4)2(3)1`
 - Hundred Hand Slap MP `5+MP(mash)`: `2(4)1(3)2(4)1(2)2(4)1(3)2`
 - EX Hundred Hand Slap `5+PP(mash)`: `2(4)1(3)2(4)1(2)2(4)1(3)2`
-- Sumo Smash LK `[2]8+LK`: `7(14)2(14)7(14)2(14)7(14)2(14)7(14)2(14)7(14)2`
-- Sumo Smash MK `[2]8+MK`: `7(14)2(14)7(14)2(14)7(14)2(14)7(14)2(14)7(14)2`
-- Sumo Smash HK `[2]8+HK`: `7(14)2(14)7(14)2(14)7(14)2(14)7(14)2(14)7(14)2`
-- EX Sumo Smash `[2]8+KK`: `6(14)3(9)6(14)3(9)6(14)3(9)6(14)3(9)6(14)3(9)6`
 
 ## Super
 
@@ -129,4 +125,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 55 | - | - |
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

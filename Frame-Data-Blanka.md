@@ -50,7 +50,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Neutral Jump MK<br>`nj.MK` | 5 | 5 | 5 | - | - | Air · No hit | - | - | - |
 | Neutral Jump HP<br>`nj.HP` | 4 | 3 | 5 | - | - | Air · No hit | - | - | - |
 | Neutral Jump HK<br>`nj.HK` | 7 | 7 | 5 | - | - | Air · No hit | - | - | - |
-| Angled Jump LP<br>`j.LP` | 5 | 7(10)7 | 5 | - | - | Air · No hit | - | - | - |
+| Angled Jump LP<br>`j.LP` | 5 | 7 | 5 | - | - | Air · No hit | - | - | - |
 | Angled Jump LK<br>`j.LK` | 5 | 5 | 5 | - | - | Air · No hit | - | - | - |
 | Angled Jump MP<br>`j.MP` | 6 | 5 | 5 | - | - | Air · No hit | - | - | - |
 | Angled Jump MK<br>`j.MK` | 5 | 5 | 5 | - | - | Air · No hit | - | - | - |
@@ -122,4 +122,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

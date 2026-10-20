@@ -61,7 +61,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Yosokyaku<br>`nj.2MK` | 3 | 1(14)10(14)×8 10 | - | - | - | Air · No hit | - | - | - |
+| Yosokyaku<br>`nj.2MK` | 3 | 1 | 7 | -22 | -26 | Air · Whiffs cr. | - | 16 | 12 |
 
 ## Throws
 
@@ -88,8 +88,8 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | EX Sonic Boom<br>`236+PP` | 14 | - | 44 | +1 | -3 | Proj | 58 | 33 | 29 |
 | Shoryuken LP<br>`623+LP` | 5 | 18 | 24 | KD | -20 | Inv 1-7 throw · Land 13 | 46 | - | 19 |
 | Shoryuken MP<br>`623+MP` | 5 | 18 | 34 | KD | -31 | Inv 1-5 full · Land 13 | 56 | - | 19 |
-| Shoryuken HP<br>`623+HP` | 5 | 18(26)×5 17 | - | - | - | No hit · Inv 1-5 full, 44-49 full, 88-93 full, 132-137 full, 176-181 full, 220-225 full | - | - | - |
-| EX Shoryuken<br>`623+PP` | 5 | 18(26)×5 17 | - | - | - | No hit · Inv 1-22 full, 44-66 full, 88-110 full, 132-154 full, 176-198 full, 220-241 full | - | - | - |
+| Shoryuken HP<br>`623+HP` | 5 | 18 | 37 | KD | -34 | Inv 1-5 full · Land 13 | 59 | - | 19 |
+| EX Shoryuken<br>`623+PP` | 5 | 18 | 39 | KD | -34 | Inv 1-22 full · Land 13 | 61 | - | 21 |
 | Hyakuretsukyaku LK<br>`214+LK` | 12 | 2 | 36 | -79 | -24° |  | 49 | 2 | 14 |
 | Hyakuretsukyaku MK<br>`214+MK` | 14 | 2 | 36 | -79 | -24° |  | 51 | 2 | 14 |
 | Hyakuretsukyaku HK<br>`214+HK` | 16 | 2 | 36 | -79 | -24° |  | 53 | 2 | 14 |
@@ -141,4 +141,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

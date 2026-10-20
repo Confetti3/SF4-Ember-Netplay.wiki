@@ -82,18 +82,14 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Shunpukyaku MK<br>`214+MK` | 17 | 3(8)6 | 18 | +1° | -3 | Whiffs cr. · Land 19 | 51 | 25 | 21 |
 | Shunpukyaku HK<br>`214+HK` | 12 | 3(6)3(7)2 | 21 | +2° | -2 | Whiffs cr. | 53 | 25 | 21 |
 | EX Shunpukyaku<br>`214+KK` | 12 | 3(6)3(7)2(12)3 | 14 | KD | +2 | Whiffs cr. · Land 29 | 61 | - | 19 |
-| Shouoken LP<br>`623+LP` | 6 | 6(23)×8 4 | - | - | - | No hit | - | - | - |
-| Shouoken MP<br>`623+MP` | 7 | 14(24)×5 14 | - | - | - | No hit | - | - | - |
-| Shouoken HP<br>`623+HP` | 12 | 20(26)×4 18 | - | - | - | No hit | - | - | - |
-| EX Shouoken<br>`623+PP` | 12 | 6 hits ⁽ᵗ⁾ | - | - | - | No hit · Inv 1-13 full, 70-83 full, 140-153 full | - | - | - |
-| Shouoken LK<br>`623+LK` | - | - | - | - | - | No hit | - | - | - |
-| Shouoken MK<br>`623+MK` | - | - | - | - | - | No hit | - | - | - |
-| Shouoken HK<br>`623+HK` | - | - | - | - | - | No hit | - | - | - |
+| Shouoken LP<br>`623+LP` | 6 | 6 | 29 | KD | -12° | Land 11 | 40 | - | 21 |
+| Shouoken MP<br>`623+MP` | 7 | 14 | 33 | KD | -20° | Land 11 | 53 | - | 21 |
+| Shouoken HP<br>`623+HP` | 12 | 20 | 31 | KD | -20 | Whiffs cr. · Land 11 | 62 | - | 21 |
+| EX Shouoken<br>`623+PP` | 12 | 6(19)19 | 32 | KD | -20 | Whiffs cr. · Inv 1-13 full · Land 60 | 87 | - | 21 |
+| Shouoken LK<br>`623+LK` | - | - | - | - | - | No hit · Land 36 | 74 | - | - |
+| Shouoken MK<br>`623+MK` | - | - | - | - | - | No hit · Land 36 | 76 | - | - |
+| Shouoken HK<br>`623+HK` | - | - | - | - | - | No hit · Land 36 | 78 | - | - |
 | EX Sakura Otoshi<br>`623+KK` | - | - | - | - | - | No hit | - | - | - |
-
-Full active timing ⁽ᵗ⁾:
-
-- EX Shouoken `623+PP`: `6(19)19(26)6(19)19(26)6(19)19`
 
 ## Super
 
@@ -138,4 +134,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

@@ -98,7 +98,7 @@ Full active timing ⁽ᵗ⁾:
 | Hien LK<br>`421+LK` | 25 | 4(9)2 | 45 | -16 | -26 | Whiffs cr. · Land 15 | 84 | 16 | 21 |
 | Hien MK<br>`421+MK` | 27 | 7 | 17 | - | - | No hit | 50 | - | - |
 | Hien HK<br>`421+HK` | 28 | 7 | 17 | - | - | No hit | 51 | - | - |
-| EX Hien<br>`421+KK` | - | - | - | - | - | No hit · Inv 1-13 throw+projectile, 34-47 throw+projectile, 68-81 throw+projectile, 102-115 throw+projectile, 136-149 throw+projectile, 170-183 throw+projectile, 204-217 throw+projectile, 238-251 throw+projectile | - | - | - |
+| EX Hien<br>`421+KK` | - | - | - | - | - | No hit · Inv 1-13 throw+projectile | - | - | - |
 | Kasumi Gake LK<br>`236+LK` | - | - | - | - | - | No hit | 20 | - | - |
 | Kasumi Gake MK<br>`236+MK` | - | - | - | - | - | No hit | 22 | - | - |
 | Kasumi Gake HK<br>`236+HK` | - | - | - | - | - | No hit | 24 | - | - |
@@ -135,9 +135,9 @@ Full active timing ⁽ᵗ⁾:
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| High Jump<br>`28` | - | - | - | - | - |  | - | - | - |
-| High Jump F<br>`29` | - | - | - | - | - |  | - | - | - |
-| High Jump B<br>`27` | - | - | - | - | - |  | - | - | - |
+| High Jump<br>`28` | - | - | - | - | - | Land 11 | 55 | - | - |
+| High Jump F<br>`29` | - | - | - | - | - | Land 11 | 55 | - | - |
+| High Jump B<br>`27` | - | - | - | - | - | Land 11 | 55 | - | - |
 | Focus Attack (held)<br>`5+MP+MK` | 21 | 2 | 34 | -20 | -20 |  | 56 | 16 | 16 |
 | Focus Attack (released early)<br>`5]MP+MK[` | 11 | 2 | 34 | -20 | -20 |  | 46 | 16 | 16 |
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
@@ -155,4 +155,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

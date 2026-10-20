@@ -84,7 +84,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Dankukyaku HK<br>`214+HK` | 17 | 2(6)3(6)2 | 21 | KD | -2 |  | 56 | - | 21 |
 | EX Dankukyaku<br>`214+KK` | 8 | 10 | 14 | KD | -3 |  | 31 | - | 21 |
 | Airborne Dankukyaku LK<br>`j.214LK` | 8 | 14 | 21 | KD | -2 | Air | - | - | 21 |
-| Airborne Dankukyaku MK<br>`j.214MK` | 5 | 1(9)2(20)1(9)2 | 39 | KD | -9 | Air · Whiffs cr. | - | - | 21 |
+| Airborne Dankukyaku MK<br>`j.214MK` | 5 | 1(9)2 | 17 | - | - | Air · No hit | - | - | - |
 | Airborne Dankukyaku HK<br>`j.214HK` | 5 | 1(9)1(10)2 | 17 | - | - | Air · No hit | - | - | - |
 | EX Airborne Dankukyaku<br>`j.214KK` | 5 | 1(6)1(7)1 | 7 | KD | +7 | Air · Whiffs cr. | - | - | 25 |
 | Koryuken LP<br>`623+LP` | 4 | 13 | 26 | KD | -21 | Inv 1-2 full, 3-4 throw · Land 11 | 42 | - | 18 |
@@ -138,4 +138,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

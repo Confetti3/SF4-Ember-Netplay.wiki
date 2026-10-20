@@ -68,6 +68,8 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Tenshin<br>`63214+K` | 14 | 2 | 51 | +7° | - |  | 66 | - | - |
+| EX Tenshin<br>`63214+KK` | 10 | 2 | 51 | +7° | - |  | 62 | - | - |
 | Shushugai<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Tenshou Tousaikyaku<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -79,11 +81,9 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Rekkaken MP<br>`236+MP` | 9 | 2 | 24 | -3° | -7° |  | 34 | 23 | 19 |
 | Rekkaken HP<br>`236+HP` | 10 | 2 | 26 | -5° | -9° |  | 37 | 23 | 19 |
 | EX Rekkaken<br>`236+PP` | - | - | - | - | - | No hit | 33 | - | - |
-| Tenshin<br>`63214+K` | 14 | 2 | 51 | - | - | No hit | 66 | - | - |
-| EX Tenshin<br>`63214+KK` | 10 | 2 | 51 | - | - | No hit | 62 | - | - |
 | Shienkyaku LK<br>`421+LK` | 5 | 12 | 38 | KD | -34 | Inv 1-4 full, 5-6 throw · Land 22 | 54 | - | 16 |
-| Shienkyaku MK<br>`421+MK` | 5 | 12(23)×6 12 | - | - | - | No hit · Inv 1-5 full, 6 throw, 35-40 full, 41 throw, 70-75 full, 76 throw, 105-110 full, 111 throw, 140-145 full, 146 throw, 175-180 full, 181 throw, 210-215 full, 216 throw | - | - | - |
-| Shienkyaku HK<br>`421+HK` | 5 | 12(23)×6 12 | - | - | - | No hit · Inv 1-5 full, 6 throw, 35-40 full, 41 throw, 70-75 full, 76 throw, 105-110 full, 111 throw, 140-145 full, 146 throw, 175-180 full, 181 throw, 210-215 full, 216 throw | - | - | - |
+| Shienkyaku MK<br>`421+MK` | 5 | 12 | 42 | KD | -31 | Whiffs cr. · Inv 1-5 full, 6 throw · Land 22 | 58 | - | 21 |
+| Shienkyaku HK<br>`421+HK` | 5 | 12 | 46 | KD | -35 | Whiffs cr. · Inv 1-5 full, 6 throw · Land 22 | 62 | - | 21 |
 | EX Shienkyaku<br>`421+KK` | 5 | 21 | 40 | KD | -38 | Whiffs cr. · Inv 1-6 full · Land 22 | 65 | - | 21 |
 | Rekkukyaku<br>`412368+LK` | 14 | 2(5)4(6)2 | 21 | 0 | -4 | Whiffs cr. · Inv 1-8 full · Land 25 | 53 | 23 | 19 |
 | Rekkukyaku<br>`412368+MK` | 16 | 2(5)4(6)2 | 19 | +2 | -2 | Whiffs cr. · Inv 1-10 full · Land 21 | 53 | 23 | 19 |
@@ -129,4 +129,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

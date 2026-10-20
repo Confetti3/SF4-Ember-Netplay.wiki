@@ -109,7 +109,7 @@ Full active timing ⁽ᵗ⁾:
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Jaguar Revolver<br>`214214+KKK` | 0+12 | 3(72)3(72)3 | - | - | - | No hit · Cinematic · Inv 1-3 full, 4-11 strike+projectile, 15-78 full, 79-86 strike+projectile, 90-153 full, 154-161 strike+projectile, 165-186 full | - | - | - |
+| Jaguar Revolver<br>`214214+KKK` | 0+12 | 3 | - | - | - | No hit · Cinematic · Inv 1-3 full, 4-11 strike+projectile | - | - | - |
 
 ## Ultra 2
 
@@ -143,4 +143,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

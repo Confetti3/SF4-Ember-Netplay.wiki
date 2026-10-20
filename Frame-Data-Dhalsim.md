@@ -73,7 +73,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Yoga Shangri-La<br>`j.236236KKK` | 0+5 | 7(128)7 | - | - | - | Air · Inv 1-9 full, 69-144 full | - | - | - |
+| Yoga Shangri-La<br>`j.236236KKK` | 0+5 | 7 | 9 | - | - | Air · Inv 1-9 full | - | - | - |
 | Yoga Smash<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Yoga Throw<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -137,4 +137,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

@@ -80,8 +80,8 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | EX Gohadoken<br>`236+PP` | 17 | - | 38 | KD | +4 | Proj | 55 | - | 27 |
 | Tatsumaki Gorasen LK<br>`214+LK` | 7 | 2(8)2(10)2 | 67 | KD | -70 | Land 26 | 97 | - | 21 |
 | Tatsumaki Gorasen MK<br>`214+MK` | 10 | 2(8)2(8)2(10)2 | 70 | KD | -83 | Land 26 | 113 | - | 21 |
-| Tatsumaki Gorasen HK<br>`214+HK` | 13 | 11 hits ⁽ᵗ⁾ | - | - | - | No hit | - | - | - |
-| EX Tatsumaki Gorasen<br>`214+KK` | 5 | 17 hits ⁽ᵗ⁾ | - | - | - | No hit · Inv 1-52 full, 102-147 full | - | - | - |
+| Tatsumaki Gorasen HK<br>`214+HK` | 13 | 5 hits ⁽ᵗ⁾ | 79 | KD | -102 | Land 26 | 135 | - | 21 |
+| EX Tatsumaki Gorasen<br>`214+KK` | 5 | 2(8)2(2)×5 2(5)2 | 79 | - | -97 | Inv 1-6 full · Land 26 | 122 | - | 21 |
 | Airborne Tatsumaki Senpukyaku LK<br>`j.214LK` | 6 | 2 | 20 | KD | -4 | Air · Whiffs cr. | - | - | 21 |
 | Airborne Tatsumaki Senpukyaku MK<br>`j.214MK` | 6 | 2 | 20 | KD | -4 | Air · Whiffs cr. | - | - | 21 |
 | Airborne Tatsumaki Senpukyaku HK<br>`j.214HK` | 6 | 2 | 20 | KD | -4 | Air · Whiffs cr. | - | - | 21 |
@@ -90,10 +90,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Senkugoshoha MP<br>`623+MP` | 21 | 4 | 23 | KD | -6 | Inv 4-13 full | 47 | - | 21 |
 | Senkugoshoha HP<br>`623+HP` | 27 | 4 | 23 | KD | -6 | Inv 5-19 full | 53 | - | 21 |
 | EX Senkugoshoha<br>`623+PP` | 32 | 4(11)4 | 22 | KD | -5 | Inv 5-24 full | 72 | - | 21 |
-| Senkugoshoha LK<br>`623+LK` | - | - | - | - | - | No hit | - | - | - |
-| Senkugoshoha MK<br>`623+MK` | - | - | - | - | - | No hit | - | - | - |
-| Senkugoshoha HK<br>`623+HK` | - | - | - | - | - | No hit | - | - | - |
-| EX Hyakkishu<br>`623+KK` | - | - | - | - | - | No hit · Inv 1-25 full, 33-58 full, 66-91 full, 99-124 full, 132-157 full, 165-190 full, 198-223 full, 231-255 full | - | - | - |
+| Senkugoshoha LK<br>`623+LK` | 43 | 11 | 20 | - | - | No hit · Land 34 | 73 | - | - |
+| Senkugoshoha MK<br>`623+MK` | 43 | 11 | 20 | - | - | No hit · Land 34 | 73 | - | - |
+| Senkugoshoha HK<br>`623+HK` | 43 | 11 | 20 | - | - | No hit · Land 34 | 73 | - | - |
+| EX Hyakkishu<br>`623+KK` | - | - | - | - | - | No hit · Inv 1-25 full | - | - | - |
 | Kongoshin (High) LP<br>`421+LP` | - | - | - | - | - | No hit | 32 | - | - |
 | Kongoshin (High) MP<br>`421+MP` | - | - | - | - | - | No hit | 32 | - | - |
 | Kongoshin (High) HP<br>`421+HP` | - | - | - | - | - | No hit | 32 | - | - |
@@ -101,8 +101,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 Full active timing ⁽ᵗ⁾:
 
-- Tatsumaki Gorasen HK `214+HK`: `2(8)2(7)2(8)2(11)2(51)2(8)2(7)2(8)2(11)2(51)1`
-- EX Tatsumaki Gorasen `214+KK`: `2(10)1(6)2(2)2(2)2(2)2(2)2(2)2(5)2(59)1(6)2(2)2(2)2(2)2(2)2(2)2(5)2`
+- Tatsumaki Gorasen HK `214+HK`: `2(8)2(7)2(8)2(11)2`
 
 ## Super
 
@@ -145,4 +144,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

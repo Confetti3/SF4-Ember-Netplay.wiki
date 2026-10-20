@@ -110,9 +110,9 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| High Jump<br>`28` | - | - | - | - | - |  | - | - | - |
-| High Jump F<br>`29` | - | - | - | - | - |  | - | - | - |
-| High Jump B<br>`27` | - | - | - | - | - |  | - | - | - |
+| High Jump<br>`28` | - | - | - | - | - | Land 11 | 59 | - | - |
+| High Jump F<br>`29` | - | - | - | - | - | Land 11 | 55 | - | - |
+| High Jump B<br>`27` | - | - | - | - | - | Land 11 | 55 | - | - |
 | Focus Attack (held)<br>`5+MP+MK` | 23 | 2 | 40 | -26 | -26 |  | 64 | 16 | 16 |
 | Focus Attack (released early)<br>`5]MP+MK[` | 13 | 2 | 40 | -26 | -26 |  | 54 | 16 | 16 |
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
@@ -132,4 +132,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

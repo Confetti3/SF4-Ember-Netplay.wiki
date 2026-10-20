@@ -133,4 +133,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Focus Attack in a cancel (released early)<br>`5]LP+MP+HP+LK+MK+HK[` | 11 | 2 | 35 | -21 | -21 |  | 47 | 16 | 16 |
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.

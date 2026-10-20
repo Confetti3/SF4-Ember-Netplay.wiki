@@ -68,10 +68,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Soul Throw<br>`623+LP` | 6 | 10(26)×6 10 | - | - | - |  | - | - | - |
-| Soul Throw<br>`623+MP` | 6 | 11(26)×6 11 | - | - | - |  | - | - | - |
-| Soul Throw<br>`623+HP` | 6 | 11(27)×6 11 | - | - | - |  | - | - | - |
-| Soul Throw<br>`623+PP` | 6 | 11(27)×6 11 | - | - | - | Inv 1-7 full, 38-45 full, 76-83 full, 114-121 full, 152-159 full, 190-197 full, 228-235 full | - | - | - |
+| Soul Throw<br>`623+LP` | 6 | 10 | 34 | - | - | Land 8 | 49 | - | - |
+| Soul Throw<br>`623+MP` | 6 | 11 | 35 | - | - | Land 8 | 51 | - | - |
+| Soul Throw<br>`623+HP` | 6 | 11 | 38 | - | - | Land 8 | 54 | - | - |
+| Soul Throw<br>`623+PP` | 6 | 11 | 38 | - | - | Inv 1-7 full · Land 8 | 54 | - | - |
 | Soul Fall<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Soul Loop<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -107,4 +107,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build afd904246f24). Do not edit this page: it is rebuilt from the data.
