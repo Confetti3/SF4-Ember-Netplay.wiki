@@ -65,6 +65,44 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Head Bomber<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Lever Break<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
+## Specials
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Dash Low Straight LP<br>`[4]3+LP` | 23 | 8 | 21 | KD | -8 |  | 51 | - | 21 |
+| Dash Low Straight MP<br>`[4]3+MP` | 30 | 8 | 21 | KD | -10 |  | 58 | - | 19 |
+| Dash Low Straight HP<br>`[4]3+HP` | 43 | 8 | 21 | KD | -11 |  | 71 | - | 18 |
+| Dash Straight LP<br>`[4]6+LP` | 13 | 7 | 17 | -1 | -3 |  | 36 | 23 | 21 |
+| Dash Straight MP<br>`[4]6+MP` | 22 | 6 | 19 | -1 | -6 |  | 46 | 24 | 19 |
+| Dash Straight HP<br>`[4]6+HP` | 35 | 6 | 20 | -1 | -8 |  | 60 | 25 | 18 |
+| EX Dash Straight<br>`[4]6+PP` | 35 | 6 | 17 | +2 | -2 |  | 57 | 25 | 21 |
+| Dash Low Straight LK<br>`[4]3+LK` | 21 | 8 | 20 | KD | -5 |  | 48 | - | 23 |
+| Dash Low Straight MK<br>`[4]3+MK` | 28 | 8 | 20 | KD | -7 |  | 55 | - | 21 |
+| Dash Low Straight HK<br>`[4]3+HK` | 41 | 8 | 20 | KD | -9 |  | 68 | - | 19 |
+| EX Dash Low Smash<br>`[4]3+KK` | 41 | 8 | 16 | KD | -3 |  | 64 | - | 21 |
+| Dash Straight LK<br>`[4]6+LK` | 14 | 4 | 20 | -1 | -3 | Whiffs cr. | 37 | 23 | 21 |
+| Dash Straight MK<br>`[4]6+MK` | 22 | 4 | 20 | +1 | -5 | Whiffs cr. | 45 | 25 | 19 |
+| Dash Straight HK<br>`[4]6+HK` | 35 | 4 | 21 | +1 | -7 | Whiffs cr. | 59 | 26 | 18 |
+| EX Dash Upper<br>`[4]6+KK` | 35 | 4 | 18 | +4 | -1 | Whiffs cr. | 56 | 26 | 21 |
+| Buffalo Head LP<br>`[2]8+LP` | 8 | 11 | 30 | KD | -20 | Whiffs cr. · Inv 1-18 throw+projectile | 48 | - | 21 |
+| Buffalo Head MP<br>`[2]8+MP` | 10 | 11 | 30 | KD | -20 | Inv 1-20 throw+projectile | 50 | - | 21 |
+| Buffalo Head HP<br>`[2]8+HP` | 12 | 11 | 29 | KD | -19 | Inv 1-22 throw+projectile | 51 | - | 21 |
+| EX Buffalo Head<br>`[2]8+PP` | 12 | 11 | 29 | KD | -19 | Inv 1-15 full | 51 | - | 21 |
+
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Crazy Buffalo (Punch)<br>`[4]646+P` | 1+9 | 6(8)6(7)6(8)6 | - | - | - | No hit · Inv 1-11 full | - | - | - |
+| Crazy Buffalo (Kick)<br>`[4]646+K` | 1+8 | 6(8)6(7)6(8)6 | - | - | - | No hit · Inv 1-10 full | - | - | - |
+
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Violent Buffalo (Punch)<br>`[4]646+PPP` | 0+11 | 6(8)6(7)1 | - | - | - | No hit · Cinematic · Inv 1-12 full | - | - | - |
+| Violent Buffalo (Kick)<br>`[4]646+KKK` | 0+10 | 6(8)6(7)1 | - | - | - | No hit · Cinematic · Inv 1-11 full | - | - | - |
+
 ## Other
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
@@ -74,4 +112,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

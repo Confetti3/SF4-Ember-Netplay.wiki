@@ -73,6 +73,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Thunderbolt LK<br>`[2]8+LK` | 38 | 5 | 41 | KD | -21 | Whiffs cr. · Inv 1-9 strike | 83 | - | 21 |
+| Thunderbolt MK<br>`[2]8+MK` | 38 | 5 | 41 | - | - | No hit · Inv 1-9 strike | 83 | - | - |
+| Thunderbolt HK<br>`[2]8+HK` | 38 | 5 | 41 | - | - | No hit · Inv 1-9 strike | 83 | - | - |
+| EX Thunderbolt<br>`[2]8+KK` | 34 | 9 | 41 | KD | -21 | Whiffs cr. · Inv 1-9 full | 83 | - | 21 |
 | Machinegun Blow LP<br>`41236+LP` | 9 | 2(5)2(10)4 | 20 | - | - | No hit | 51 | - | - |
 | Machinegun Blow MP<br>`41236+MP` | 16 | 2(5)2(5)2(10)4 | 21 | - | - | No hit | 66 | - | - |
 | Machinegun Blow HP<br>`41236+HP` | 18 | 2(5)×4 2(6)4 | 22 | - | - | No hit | 79 | - | - |
@@ -125,4 +129,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

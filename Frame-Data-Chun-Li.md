@@ -86,10 +86,21 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Kikoken MP<br>`[4]6+MP` | 12 | - | 29 | +1° | -3° | Proj | 41 | 31 | 27 |
 | Kikoken HP<br>`[4]6+HP` | 10 | - | 31 | -1° | -5° | Proj | 41 | 31 | 27 |
 | EX Kikoken<br>`[4]6+PP` | 10 | - | 38 | KD | -4° | Proj | 48 | - | 27 |
+| Spinning Bird Kick LK<br>`[2]8+LK` | 13 | 5 hits ⁽ᵗ⁾ | 20 | KD | -1 | Whiffs cr. | 56 | - | 21 |
+| Spinning Bird Kick MK<br>`[2]8+MK` | 14 | 7 hits ⁽ᵗ⁾ | 21 | +2° | -2 | Whiffs cr. · Land 23 | 72 | 25 | 21 |
+| Spinning Bird Kick HK<br>`[2]8+HK` | 22 | 9 hits ⁽ᵗ⁾ | 27 | - | -8 | Whiffs cr. · Land 16 | 97 | - | 21 |
+| EX Spinning Bird Kick<br>`[2]8+KK` | 6 | 5 hits ⁽ᵗ⁾ | 18 | KD | -10 | Whiffs cr. · Inv 1-7 full | 44 | - | 21 |
 | Hyakuretsukyaku LK<br>`5+LK(mash)` | 4 | 2(6)×3 2 | 17 | -18° | -22° |  | 46 | 25 | 21 |
 | Hyakuretsukyaku MK<br>`5+MK(mash)` | 7 | 1(4)2(4)1(4)1 | 20 | -7° | -5° |  | 43 | 25 | 21 |
 | Hyakuretsukyaku HK<br>`5+HK(mash)` | 7 | 1(4)1(4)1(3)1 | 21 | +3° | -1 | Whiffs cr. | 42 | 25 | 21 |
 | EX Hyakuretsukyaku<br>`5+KK(mash)` | 4 | 1(3)×3 1 | 19 | KD | +1 |  | 35 | - | 21 |
+
+Full active timing ⁽ᵗ⁾:
+
+- Spinning Bird Kick LK `[2]8+LK`: `2(2)1(5)2(4)2(4)2`
+- Spinning Bird Kick MK `[2]8+MK`: `2(2)1(5)1(5)2(4)2(6)1(5)2`
+- Spinning Bird Kick HK `[2]8+HK`: `1(2)1(5)2(4)2(4)2(6)2(3)2(5)2(4)2`
+- EX Spinning Bird Kick `[2]8+KK`: `2(1)2(3)2(4)2(3)2`
 
 ## Super
 
@@ -144,4 +155,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

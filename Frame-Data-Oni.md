@@ -106,6 +106,12 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Rakan Dantojin HK<br>`41236+HK` | 34 | 2 | 25 | KD | -8 |  | 60 | - | 19 |
 | EX Rakan Dantojin<br>`41236+KK` | 34 | 2 | 32 | KD | -13 | Inv 1-38 projectile | 67 | - | 21 |
 
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Raging Demon<br>`LP/LP/6LK/5HP` | 0+1 | 35 | 13 | - | - | No hit · Inv 1 full | 48 | - | - |
+
 ## Ultra 1
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
@@ -144,4 +150,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

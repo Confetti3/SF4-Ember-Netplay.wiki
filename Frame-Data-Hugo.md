@@ -59,7 +59,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Moonsault Press<br>`360+LP` | 2 | 2 | 53 | - | - |  | 56 | - | - |
 | Moonsault Press<br>`360+MP` | 2 | 2 | 51 | - | - |  | 54 | - | - |
 | Moonsault Press<br>`360+HP` | 2 | 2 | 47 | - | - |  | 50 | - | - |
-| EX Moonsault Press<br>`360+PP` | 5 | 2 | 51 | - | - | Inv 1-6 strike+projectile | 57 | - | - |
+| Moonsault Press<br>`360+PP` | 5 | 2 | 51 | - | - | Inv 1-6 strike+projectile | 57 | - | - |
 | Neck Hanging Tree<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Body Slam<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -83,6 +83,12 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Hammer Mountain<br>`236236+LP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
 | Hammer Mountain<br>`236236+MP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
 | Hammer Mountain<br>`236236+HP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
+
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Gigas Breaker<br>`720+PPP` | 0+1 | 2 | 46 | - | - | No hit · Cinematic · Inv 1-2 full | 48 | - | - |
 
 ## Ultra 2
 
@@ -113,4 +119,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

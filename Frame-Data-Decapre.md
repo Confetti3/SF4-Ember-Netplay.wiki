@@ -81,6 +81,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | EX Scramble<br>`[4]6+LK+MK` | - | - | - | - | - | No hit · Inv 7-33 full | 73 | - | - |
 | EX Scramble<br>`[4]6+MK+HK` | - | - | - | - | - | No hit · Inv 4-35 full | 70 | - | - |
 | EX Scramble<br>`[4]6+LK+HK` | - | - | - | - | - | No hit · Inv 4-35 full | 70 | - | - |
+| Psycho Sting LP<br>`[2]8+LP` | 5 | 9 | 36 | KD | -28° | Inv 1-8 strike | 49 | - | 17 |
+| Psycho Sting MP<br>`[2]8+MP` | 5 | 9 | 36 | KD | -28° | Inv 1-8 projectile | 49 | - | 17 |
+| Psycho Sting HP<br>`[2]8+HP` | 5 | 9 | 36 | KD | -28° | Inv 1-8 throw | 49 | - | 17 |
+| EX Psycho Sting<br>`[2]8+PP` | 5 | 9 | 36 | KD | -24° | Inv 1-8 full | 49 | - | 21 |
 | Rapid Dagger LP<br>`5+LP(mash)` | 9 | 2(4)2(6)2(11)2 | 18 | KD | -3° |  | 55 | - | 17 |
 | Rapid Dagger MP<br>`5+MP(mash)` | 9 | 6 hits ⁽ᵗ⁾ | 19 | KD | -5° |  | 71 | - | 16 |
 | Rapid Dagger HP<br>`5+HP(mash)` | 9 | 8 hits ⁽ᵗ⁾ | 20 | KD | -7° |  | 84 | - | 15 |
@@ -113,6 +117,7 @@ Full active timing ⁽ᵗ⁾:
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
 | DCM - anti-ground<br>`[4]646+KKK` | 0+7 | 4 | 55 | - | -39° | No hit · Cinematic · Inv 1-10 full | 65 | - | 21 |
+| DCM - anti-air<br>`[1]319+KKK` | 0+4 | 4 | 52 | - | - | No hit · Cinematic · Inv 1-7 full | 59 | - | - |
 
 ## Other
 
@@ -123,4 +128,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

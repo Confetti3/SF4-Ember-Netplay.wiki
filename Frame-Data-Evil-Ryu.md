@@ -104,6 +104,12 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Ryusokyaku HK<br>`41236+HK` | 25 | 2 | 18 | KD | +1° |  | 44 | - | 21 |
 | EX Ryusokyaku<br>`41236+KK` | 21 | 2 | 22 | -23 | -4 | Whiffs cr. | 44 | 1 | 20 |
 
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Raging Demon<br>`LP/LP/6LK/5HP` | 0+1 | 35 | 13 | - | - | No hit | 48 | - | - |
+
 ## Ultra 1
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
@@ -127,4 +133,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Focus Attack in a cancel (released early)<br>`5]LP+MP+HP+LK+MK+HK[` | 11 | 2 | 35 | -21 | -21 |  | 47 | 16 | 16 |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

@@ -55,10 +55,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Mexico L<br>`360+LP` | 2 | 2 | 52 | - | - |  | 55 | - | - |
-| Mexico M<br>`360+MP` | 2 | 2 | 50 | - | - |  | 53 | - | - |
-| Mexico H<br>`360+HP` | 2 | 2 | 48 | - | - |  | 51 | - | - |
-| Mexico EX<br>`360+PP` | 4 | 2 | 47 | - | - | Inv 1-5 strike+projectile | 52 | - | - |
+| Mexican Typhoon<br>`360+LP` | 2 | 2 | 52 | - | - |  | 55 | - | - |
+| Mexican Typhoon<br>`360+MP` | 2 | 2 | 50 | - | - |  | 53 | - | - |
+| Mexican Typhoon<br>`360+HP` | 2 | 2 | 48 | - | - |  | 51 | - | - |
+| Mexican Typhoon<br>`360+PP` | 4 | 2 | 47 | - | - | Inv 1-5 strike+projectile | 52 | - | - |
 | Neck Hanging Tree<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Mexican Throw<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -74,6 +74,18 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Tomahawk Buster MP<br>`623+MP` | 6 | 11 | 32 | KD | -19 | Inv 1-5 throw · Land 14 | 48 | - | 21 |
 | Tomahawk Buster HP<br>`623+HP` | 8 | 11 | 37 | KD | -23 | Whiffs cr. · Inv 8-11 strike+projectile · Land 14 | 55 | - | 21 |
 | EX Tomahawk Buster<br>`623+PP` | 5 | 11 | 40 | KD | -30 | Inv 1-7 full · Land 14 | 55 | - | 21 |
+
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Double Typhoon<br>`720+LP` | 0+1 | 1 | 41 | - | - | No hit · Inv 1-2 full | 42 | - | - |
+
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Raging Typhoon<br>`720+PPP` | 0+1 | 1 | 41 | - | - | No hit · Cinematic | 42 | - | - |
 
 ## Ultra 2
 
@@ -108,4 +120,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

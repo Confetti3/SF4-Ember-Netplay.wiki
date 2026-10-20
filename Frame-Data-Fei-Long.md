@@ -85,6 +85,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Shienkyaku MK<br>`421+MK` | 5 | 12(23)×6 12 | - | - | - | No hit · Inv 1-5 full, 6 throw, 35-40 full, 41 throw, 70-75 full, 76 throw, 105-110 full, 111 throw, 140-145 full, 146 throw, 175-180 full, 181 throw, 210-215 full, 216 throw | - | - | - |
 | Shienkyaku HK<br>`421+HK` | 5 | 12(23)×6 12 | - | - | - | No hit · Inv 1-5 full, 6 throw, 35-40 full, 41 throw, 70-75 full, 76 throw, 105-110 full, 111 throw, 140-145 full, 146 throw, 175-180 full, 181 throw, 210-215 full, 216 throw | - | - | - |
 | EX Shienkyaku<br>`421+KK` | 5 | 21 | 40 | KD | -38 | Whiffs cr. · Inv 1-6 full · Land 22 | 65 | - | 21 |
+| Rekkukyaku<br>`412368+LK` | 14 | 2(5)4(6)2 | 21 | 0 | -4 | Whiffs cr. · Inv 1-8 full · Land 25 | 53 | 23 | 19 |
+| Rekkukyaku<br>`412368+MK` | 16 | 2(5)4(6)2 | 19 | +2 | -2 | Whiffs cr. · Inv 1-10 full · Land 21 | 53 | 23 | 19 |
+| Rekkukyaku<br>`412368+HK` | 18 | 2(5)4(6)2 | 17 | +4 | 0 | Whiffs cr. | 53 | 23 | 19 |
+| EX Rekkukyaku<br>`412368+KK` | 18 | 2(5)4(6)2 | 17 | +4 | 0 | Whiffs cr. · Inv 1-12 full, 13-36 projectile · Land 19 | 53 | 23 | 19 |
 
 ## Super
 
@@ -125,4 +129,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

@@ -74,11 +74,11 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Oil Rocket<br>`360+LP` | 3 | 2 | 56 | - | - |  | 60 | - | - |
 | Oil Rocket<br>`360+MP` | 3 | 2 | 56 | - | - |  | 60 | - | - |
 | Oil Rocket<br>`360+HP` | 3 | 2 | 56 | - | - |  | 60 | - | - |
-| EX Oil Rocket<br>`360+PP` | 3 | 2 | 56 | - | - | Inv 1-4 strike+projectile | 60 | - | - |
-| Oil Dive<br>`360+LK` | 9 | 4 | 57 | - | - |  | 69 | - | - |
-| Oil Dive<br>`360+MK` | 14 | 4 | 57 | - | - |  | 74 | - | - |
-| Oil Dive<br>`360+HK` | 22 | 4 | 57 | - | - |  | 82 | - | - |
-| EX Oil Dive<br>`360+KK` | 19 | 4 | 57 | - | - |  | 79 | - | - |
+| Oil Rocket<br>`360+PP` | 3 | 2 | 56 | - | - | Inv 1-4 strike+projectile | 60 | - | - |
+| Oil Rocket<br>`360+LK` | 9 | 4 | 57 | - | - |  | 69 | - | - |
+| Oil Rocket<br>`360+MK` | 14 | 4 | 57 | - | - |  | 74 | - | - |
+| Oil Rocket<br>`360+HK` | 22 | 4 | 57 | - | - |  | 82 | - | - |
+| Oil Dive<br>`360+KK` | 19 | 4 | 57 | - | - |  | 79 | - | - |
 | Hakan Throw<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Hakan Reverse<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -99,6 +99,12 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Flying Oil Spin<br>`236236+MK` | 1+12 | 3 | 57 | - | - | No hit · Inv 1 full, 2-12 throw | 72 | - | - |
 | Flying Oil Spin<br>`236236+HK` | 1+16 | 3 | 57 | - | - | No hit · Inv 1 full, 2-16 projectile | 76 | - | - |
 
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Oil Coaster<br>`720+PPP` | 0+1 | 2 | 51 | - | - | No hit · Cinematic · Inv 1-2 full | 53 | - | - |
+
 ## Ultra 2
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
@@ -114,4 +120,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

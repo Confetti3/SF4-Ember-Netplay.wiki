@@ -55,14 +55,14 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Screw L<br>`360+LP` | 2 | 2 | 52 | - | - |  | 55 | - | - |
-| Screw M<br>`360+MP` | 2 | 2 | 50 | - | - |  | 53 | - | - |
-| Screw H<br>`360+HP` | 2 | 2 | 48 | - | - |  | 51 | - | - |
-| Screw EX<br>`360+PP` | 4 | 2 | 47 | - | - | Inv 1-5 strike+projectile | 52 | - | - |
-| Atomic Suplex<br>`360+LK` | 2 | 2(60)2 | 45 | - | - |  | 110 | - | - |
-| Final Atomic Buster<br>`360+MK` | 2 | 2(61)2 | 45 | - | - |  | 111 | - | - |
-| Ultimate Atomic Buster<br>`360+HK` | 2 | 2(68)2 | 45 | - | - |  | 118 | - | - |
-| EX Atomic Suplex<br>`360+KK` | 2 | 2(101)2 | 45 | - | - |  | 151 | - | - |
+| Spinning Piledriver<br>`360+LP` | 2 | 2 | 52 | - | - |  | 55 | - | - |
+| Spinning Piledriver<br>`360+MP` | 2 | 2 | 50 | - | - |  | 53 | - | - |
+| Spinning Piledriver<br>`360+HP` | 2 | 2 | 48 | - | - |  | 51 | - | - |
+| Spinning Piledriver<br>`360+PP` | 4 | 2 | 47 | - | - | Inv 1-5 strike+projectile | 52 | - | - |
+| Spinning Piledriver<br>`360+LK` | 2 | 2(60)2 | 45 | - | - |  | 110 | - | - |
+| Spinning Piledriver<br>`360+MK` | 2 | 2(61)2 | 45 | - | - |  | 111 | - | - |
+| Spinning Piledriver<br>`360+HK` | 2 | 2(68)2 | 45 | - | - |  | 118 | - | - |
+| Flying Power Bomb<br>`360+KK` | 2 | 2(101)2 | 45 | - | - |  | 151 | - | - |
 | Bodyslam<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Brain Buster<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -81,11 +81,25 @@ Full active timing ⁽ᵗ⁾:
 
 - EX Double Lariat `5+PPP`: `2(4)7(2)7(3)9(2)8(4)3`
 
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Final Atomic Buster<br>`720+LP` | 0+1 | 1 | 46 | - | - | No hit · Inv 1 full | 47 | - | - |
+| Final Atomic Buster<br>`720+MP` | 0+1 | 1 | 46 | - | - | No hit · Inv 1 full | 47 | - | - |
+| Final Atomic Buster<br>`720+HP` | 0+1 | 1 | 46 | - | - | No hit · Inv 1 full | 47 | - | - |
+
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Ultimate Atomic Buster<br>`720+PPP` | 0+1 | 1 | 46 | - | - | No hit · Cinematic · Inv 1 full | 47 | - | - |
+
 ## Ultra 2
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| UC Blizzard<br>`j.720KKK` | 0+3 | 7 | - | - | - | Air · No hit · Cinematic · Inv 1-9 full | - | - | - |
+| Siberian Blizzard<br>`j.720KKK` | 0+3 | 7 | - | - | - | Air · No hit · Cinematic · Inv 1-9 full | - | - | - |
 
 ## Other
 
@@ -108,4 +122,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

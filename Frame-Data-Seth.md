@@ -71,10 +71,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Hyakuretsukyaku<br>`214+MP` | 24 | 25 | 25 | - | - | Inv 24-72 projectile | 73 | - | - |
 | Hyakuretsukyaku<br>`214+HP` | 26 | 25 | 25 | - | - | Inv 26-74 projectile | 75 | - | - |
 | Tanden Engine<br>`214+PP` | 23 | 24 | 25 | - | -3 | Inv 23-70 projectile | 71 | - | 46 |
-| Screw L<br>`360+LP` | 3 | 2 | 49 | - | - |  | 53 | - | - |
-| Screw M<br>`360+MP` | 3 | 2 | 53 | - | - |  | 57 | - | - |
-| Screw H<br>`360+HP` | 3 | 2 | 56 | - | - |  | 60 | - | - |
-| Screw EX<br>`360+PP` | 3 | 2 | 49 | - | - | Inv 1-4 strike+projectile | 53 | - | - |
+| Spinning Piledriver<br>`360+LP` | 3 | 2 | 49 | - | - |  | 53 | - | - |
+| Spinning Piledriver<br>`360+MP` | 3 | 2 | 53 | - | - |  | 57 | - | - |
+| Spinning Piledriver<br>`360+HP` | 3 | 2 | 56 | - | - |  | 60 | - | - |
+| Spinning Piledriver<br>`360+PP` | 3 | 2 | 49 | - | - | Inv 1-4 strike+projectile | 53 | - | - |
 | Genocide Shot<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Death Throw<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
@@ -141,4 +141,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

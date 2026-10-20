@@ -87,11 +87,33 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Scarlet Terror MK<br>`[1]6+MK` | 7 | 10 | 23 | KD | -12 | Whiffs cr. · Inv 1-16 throw · Land 13 | 39 | - | 21 |
 | Scarlet Terror HK<br>`[1]6+HK` | 4 | 13 | 23 | KD | -15 | Inv 1-16 throw · Land 10 | 39 | - | 21 |
 | EX Scarlet Terror<br>`[1]6+KK` | 4 | 13 | 23 | KD | -15 | Inv 1-4 throw+projectile · Land 10 | 39 | - | 21 |
+| Sky High Claw LP<br>`[2]8+LP` | - | - | - | - | - | No hit | - | - | - |
+| Sky High Claw MP<br>`[2]8+MP` | - | - | - | - | - | No hit | - | - | - |
+| Sky High Claw HP<br>`[2]8+HP` | - | - | - | - | - | No hit | - | - | - |
+| EX Sky High Claw<br>`[2]8+PP` | - | - | - | - | - | No hit | - | - | - |
+| Sky High Claw LK<br>`[2]8+LK` | - | - | - | - | - | No hit | - | - | - |
+| Sky High Claw MK<br>`[2]8+MK` | - | - | - | - | - | No hit | - | - | - |
+| Sky High Claw HK<br>`[2]8+HK` | - | - | - | - | - | No hit | - | - | - |
+| EX Flying Barcelona Attack<br>`[2]8+KK` | 9 | 181 | - | - | - | No hit | - | - | - |
 
 Full active timing ⁽ᵗ⁾:
 
 - Rolling Crystal Flash HP `[4]6+HP`: `9(5)8(5)9(5)8(6)4`
 - EX Rolling Crystal Flash `[4]6+PP`: `9(5)8(5)9(5)8(6)4`
+
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Flying Barcelona Special<br>`[1]319+LK` | 9 | 179 | - | - | - | No hit | - | - | - |
+| Flying Barcelona Special<br>`[1]319+MK` | 9 | 179 | - | - | - | No hit | - | - | - |
+| Flying Barcelona Special<br>`[1]319+HK` | 9 | 179 | - | - | - | No hit | - | - | - |
+
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Bloody High Claw<br>`[1]319+KKK` | 8 | 1 | - | - | - | No hit · Cinematic · Inv 1-187 throw+projectile | - | - | - |
 
 ## Ultra 2
 
@@ -127,4 +149,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

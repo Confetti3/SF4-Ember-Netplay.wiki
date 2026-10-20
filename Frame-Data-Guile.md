@@ -85,6 +85,24 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Sonic Boom MP<br>`[4]6+MP` | 9 | - | 22 | +8 | +2 | Proj | 31 | 31 | 25 |
 | Sonic Boom HP<br>`[4]6+HP` | 9 | - | 24 | +6 | 0 | Proj | 33 | 31 | 25 |
 | EX Sonic Boom<br>`[4]6+PP` | 11 | - | 28 | +4 | +1 | Proj | 39 | 25 | 22 |
+| Flash Kick LK<br>`[2]8+LK` | 4 | 11 | 43 | KD | -36 | Inv 1-6 full, 7-14 throw | 57 | - | 18 |
+| Flash Kick MK<br>`[2]8+MK` | 4 | 11 | 45 | KD | -38 | Inv 1-4 full, 5-14 throw · Land 32 | 59 | - | 18 |
+| Flash Kick HK<br>`[2]8+HK` | 4 | 11 | 47 | KD | -40 | Inv 1-4 full, 5-14 throw · Land 30 | 61 | - | 18 |
+| EX Flash Kick<br>`[2]8+KK` | 4 | 11 | 47 | KD | -35 | Inv 1-6 full, 7-14 throw · Land 30 | 61 | - | 21 |
+
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Double Flash<br>`[1]319+LK` | 1+2 | 8(10)11 | 43 | - | -24 | Whiffs cr. · Inv 1-8 full, 14-22 throw | 74 | - | 21 |
+| Double Flash<br>`[1]319+MK` | 1+3 | 7(15)11 | 45 | - | -26 | Whiffs cr. · Inv 1-9 full, 19-27 throw · Land 78 | 81 | - | 21 |
+| Double Flash<br>`[1]319+HK` | 1+5 | 7(19)11 | 47 | - | -28 | Whiffs cr. · Inv 1-11 full, 25-33 throw · Land 84 | 89 | - | 21 |
+
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Flash Explosion<br>`[1]319+KKK` | 0+6 | 6(33)3 | - | - | - | No hit · Cinematic · Inv 1-9 full, 48-82 full | - | - | - |
 
 ## Ultra 2
 
@@ -101,4 +119,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

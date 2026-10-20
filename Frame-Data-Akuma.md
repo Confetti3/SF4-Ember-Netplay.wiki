@@ -107,6 +107,24 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Asyura Senku123f<br>`623+KKK` | - | - | - | - | - | No hit · Inv 1-40 full | 53 | - | - |
 | Asyura Senku123b<br>`421+KKK` | - | - | - | - | - | No hit · Inv 1-40 full | 53 | - | - |
 
+## Super
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Raging Demon<br>`LP/LP/6LK/5HP` | 0+1 | 35 | 13 | - | - | No hit | 48 | - | - |
+
+## Ultra 1
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Wrath of the Raging Demon<br>`LP/LP/4LK/5HP` | 0+5 | 33 | 19 | - | - | No hit · Cinematic · Inv 1-6 full | 56 | - | - |
+
+## Ultra 2
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Demon Armageddon<br>`88+KKK` | 0+14 | 2 | 46 | - | -27 | Whiffs cr. · No hit · Cinematic · Inv 1-15 full | 61 | - | 21 |
+
 ## Other
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
@@ -116,4 +134,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

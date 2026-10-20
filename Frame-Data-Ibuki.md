@@ -135,6 +135,9 @@ Full active timing ⁽ᵗ⁾:
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| High Jump<br>`28` | - | - | - | - | - |  | - | - | - |
+| High Jump F<br>`29` | - | - | - | - | - |  | - | - | - |
+| High Jump B<br>`27` | - | - | - | - | - |  | - | - | - |
 | Focus Attack (held)<br>`5+MP+MK` | 21 | 2 | 34 | -20 | -20 |  | 56 | 16 | 16 |
 | Focus Attack (released early)<br>`5]MP+MK[` | 11 | 2 | 34 | -20 | -20 |  | 46 | 16 | 16 |
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
@@ -152,4 +155,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

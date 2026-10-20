@@ -76,6 +76,12 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Psycho Crusher MK<br>`[4]6+MK` | 13 | 2(1)4 | 22 | KD | -5° | Inv 7-17 throw | 41 | - | 21 |
 | Psycho Crusher HK<br>`[4]6+HK` | 16 | 2(1)4 | 25 | KD | -8° | Inv 9-20 throw | 47 | - | 21 |
 | EX Double Knee Press<br>`[4]6+KK` | 13 | 2(1)4 | 25 | KD | -8° | Inv 1-12 full, 13-17 throw | 44 | - | 21 |
+| Head Press LK<br>`[2]8+LK` | - | - | - | - | - | No hit | - | - | - |
+| Head Press MK<br>`[2]8+MK` | - | - | - | - | - | No hit | - | - | - |
+| Head Press HK<br>`[2]8+HK` | - | - | - | - | - | No hit | - | - | - |
+| EX Head Press<br>`[2]8+KK` | - | - | - | - | - | No hit · Inv 1-198 full | - | - | - |
+| Head Press LP<br>`[2]8+LP` | - | - | - | - | - | No hit | 16 | - | - |
+| Devil Jump EX<br>`[2]8+PP` | - | - | - | - | - | No hit · Inv 1-13 full | 16 | - | - |
 | Warp A<br>`623+PPP` | - | - | - | - | - | No hit · Inv 1-29 full | 47 | - | - |
 | Warp B<br>`623+KKK` | - | - | - | - | - | No hit · Inv 1-29 full | 47 | - | - |
 | Warp C<br>`421+PPP` | - | - | - | - | - | No hit · Inv 1-29 full | 47 | - | - |
@@ -122,4 +128,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

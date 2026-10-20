@@ -86,6 +86,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Rolling Attack MK<br>`[4]6+MK` | 28 | 29 | 6 | - | - | No hit · Land 8 | 62 | - | - |
 | Rolling Attack HK<br>`[4]6+HK` | 28 | 33 | 6 | - | - | No hit · Land 9 | 66 | - | - |
 | EX Backstep Roll<br>`[4]6+KK` | 28 | 33 | 47 | KD | -28 | Inv 1-22 full, 23-27 throw · Land 50 | 107 | - | 20 |
+| Vertical Roll LK<br>`[2]8+LK` | 4 | 1 | 41 | -17 | -21 | Land 9 | 45 | 25 | 21 |
+| Vertical Roll MK<br>`[2]8+MK` | 4 | 1 | 41 | -17 | -21 | Land 9 | 45 | 25 | 21 |
+| Vertical Roll HK<br>`[2]8+HK` | 4 | 1 | 41 | -17 | -21 | Land 9 | 45 | 25 | 21 |
+| EX Vertical Roll<br>`[2]8+KK` | 4 | 1 | 46 | KD | -26 | Inv 1-4 full · Land 14 | 50 | - | 21 |
 | Electric Thunder LP<br>`5+LP(mash)` | 5 | 4 | 12 | KD | +5 |  | 20 | - | 21 |
 
 ## Super
@@ -102,6 +106,13 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
 | Lightning Cannonball<br>`[4]646+PPP` | 0+4 | 2(20)27 | - | - | - | No hit · Cinematic · Inv 1-27 full, 52 throw | - | - | - |
 
+## Ultra 2
+
+| Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| UC Shout S<br>`[1]318+PPP` | 0+7 | 37 | - | - | - | No hit · Cinematic · Inv 1-7 full, 8-43 projectile | - | - | - |
+| UC Shout G<br>`[1]318+KKK` | 0+12 | 2(7)2 | - | - | - | No hit · Cinematic · Inv 1-11 full, 12-48 projectile | - | - | - |
+
 ## Other
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
@@ -111,4 +122,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.

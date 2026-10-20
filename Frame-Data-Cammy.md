@@ -81,6 +81,10 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Quick Spin Knuckle MP<br>`63214+MP` | 33 | 11 | 10 | KD | +3 | Whiffs cr. · Inv 1 strike+projectile | 53 | - | 21 |
 | Quick Spin Knuckle HP<br>`63214+HP` | 36 | 11 | 10 | KD | +3 | Whiffs cr. · Inv 1 strike+projectile · Land 32 | 56 | - | 21 |
 | EX Quick Spin Knuckle<br>`63214+PP` | 33 | 11 | 10 | KD | +3 | Whiffs cr. · Inv 1-25 strike+projectile | 53 | - | 21 |
+| Hooligan Combination LP<br>`12369+LP` | 63 | 9 | 13 | - | - | No hit · Land 37 | 84 | - | - |
+| Hooligan Combination MP<br>`12369+MP` | 55 | 9 | 13 | KD | -1 | Whiffs cr. · Land 36 | 76 | - | 21 |
+| Hooligan Combination HP<br>`12369+HP` | 49 | 9 | 13 | KD | -1 | Whiffs cr. · Land 38 | 70 | - | 21 |
+| EX Hooligan Combination<br>`12369+PP` | - | - | - | - | - | No hit | - | - | - |
 | EX Cannon Strike<br>`j.214KK` | 12 | 7 | 5 | +14 | +5 | Air | - | 25 | 16 |
 
 ## Super
@@ -112,4 +116,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-21 from the game's own files by Ember's battle simulator (build 7fb87b073a73). Do not edit this page: it is rebuilt from the data.
