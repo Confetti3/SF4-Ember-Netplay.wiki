@@ -88,7 +88,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Hozanto LK<br>`214+LK` | 10 | 2(6)1(7)1 | 30 | KD | -18 | Whiffs cr. · Inv 1-9 throw · Land 19 | 56 | - | 21 |
 | Hozanto MK<br>`214+MK` | 9 | 2(6)2(6)2 | 35 | KD | -24 | Whiffs cr. · Inv 1-8 projectile · Land 19 | 61 | - | 21 |
 | Hozanto HK<br>`214+HK` | 6 | 3(6)1(7)1(6)1 | 35 | - | - | No hit · Land 19 | 65 | - | - |
-| Senpukyaku Ex3<br>`214+LK+HK` | 4 | 2(5)1(6)1(5)2 | 35 | KD | -29 | Whiffs cr. · Inv 1-10 full · Land 19 | 60 | - | 21 |
+| EX Bushin Senpukyaku<br>`214+LK+HK` | 4 | 2(5)1(6)1(5)2 | 35 | KD | -29 | Whiffs cr. · Inv 1-10 full · Land 19 | 60 | - | 21 |
 | Run LK<br>`236+LK` | - | - | - | - | - | No hit | 86 | - | - |
 | Run MK<br>`236+MK` | - | - | - | - | - | No hit | 86 | - | - |
 | Run HK<br>`236+HK` | - | - | - | - | - | No hit | 86 | - | - |
@@ -137,4 +137,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.

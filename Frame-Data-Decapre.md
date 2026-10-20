@@ -68,29 +68,29 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
 | Shadow Suplex<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
-| Frakensteiner<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
+| Frankensteiner<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Flying Neck Hunt<br>`j.LP+LK` | 5 | 2 | 5 | - | - | Air | - | - | - |
 
 ## Specials
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Scramble (Ground)<br>`[4]6+LK` | - | - | - | - | - | No hit · Inv 13-39 full | 79 | - | - |
-| Scramble M<br>`[4]6+MK` | - | - | - | - | - | No hit · Inv 13-35 full | 70 | - | - |
-| Scramble H<br>`[4]6+HK` | - | - | - | - | - | No hit · Inv 13-35 full | 70 | - | - |
-| EX Scramble LM<br>`[4]6+LK+MK` | - | - | - | - | - | No hit · Inv 7-33 full | 73 | - | - |
-| EX Scramble MH<br>`[4]6+MK+HK` | - | - | - | - | - | No hit · Inv 4-35 full | 70 | - | - |
-| EX Scramble HL<br>`[4]6+LK+HK` | - | - | - | - | - | No hit · Inv 4-35 full | 70 | - | - |
-| Rapid L<br>`5+LP(mash)` | 9 | 2(4)2(6)2(11)2 | 18 | KD | -3° |  | 55 | - | 17 |
-| Rapid M<br>`5+MP(mash)` | 9 | 6 hits ⁽ᵗ⁾ | 19 | KD | -5° |  | 71 | - | 16 |
-| Rapid H<br>`5+HP(mash)` | 9 | 8 hits ⁽ᵗ⁾ | 20 | KD | -7° |  | 84 | - | 15 |
-| Rapid EX<br>`5+PP(mash)` | 9 | 8 hits ⁽ᵗ⁾ | 15 | KD | 0° |  | 80 | - | 17 |
+| Scramble LK<br>`[4]6+LK` | - | - | - | - | - | No hit · Inv 13-39 full | 79 | - | - |
+| Scramble MK<br>`[4]6+MK` | - | - | - | - | - | No hit · Inv 13-35 full | 70 | - | - |
+| Scramble HK<br>`[4]6+HK` | - | - | - | - | - | No hit · Inv 13-35 full | 70 | - | - |
+| EX Scramble<br>`[4]6+LK+MK` | - | - | - | - | - | No hit · Inv 7-33 full | 73 | - | - |
+| EX Scramble<br>`[4]6+MK+HK` | - | - | - | - | - | No hit · Inv 4-35 full | 70 | - | - |
+| EX Scramble<br>`[4]6+LK+HK` | - | - | - | - | - | No hit · Inv 4-35 full | 70 | - | - |
+| Rapid Dagger LP<br>`5+LP(mash)` | 9 | 2(4)2(6)2(11)2 | 18 | KD | -3° |  | 55 | - | 17 |
+| Rapid Dagger MP<br>`5+MP(mash)` | 9 | 6 hits ⁽ᵗ⁾ | 19 | KD | -5° |  | 71 | - | 16 |
+| Rapid Dagger HP<br>`5+HP(mash)` | 9 | 8 hits ⁽ᵗ⁾ | 20 | KD | -7° |  | 84 | - | 15 |
+| EX Rapid Dagger<br>`5+PP(mash)` | 9 | 8 hits ⁽ᵗ⁾ | 15 | KD | 0° |  | 80 | - | 17 |
 
 Full active timing ⁽ᵗ⁾:
 
-- Rapid M `5+MP(mash)`: `2(5)2(6)2(4)2(5)2(12)2`
-- Rapid H `5+HP(mash)`: `2(5)2(6)2(4)2(6)2(4)2(5)2(10)2`
-- Rapid EX `5+PP(mash)`: `2(5)2(6)2(4)2(6)2(4)2(5)2(11)2`
+- Rapid Dagger MP `5+MP(mash)`: `2(5)2(6)2(4)2(5)2(12)2`
+- Rapid Dagger HP `5+HP(mash)`: `2(5)2(6)2(4)2(6)2(4)2(5)2(10)2`
+- EX Rapid Dagger `5+PP(mash)`: `2(5)2(6)2(4)2(6)2(4)2(5)2(11)2`
 
 ## Super
 
@@ -106,13 +106,13 @@ Full active timing ⁽ᵗ⁾:
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Uc1<br>`[4]646+PPP` | 0+14 | - | 21 | - | +35 | Proj · Cinematic | 35 | - | 25 |
+| Psycho Stream<br>`[4]646+PPP` | 0+14 | - | 21 | - | +35 | Proj · Cinematic | 35 | - | 25 |
 
 ## Ultra 2
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Uc2 L<br>`[4]646+KKK` | 0+7 | 4 | 55 | - | -39° | No hit · Cinematic · Inv 1-10 full | 65 | - | 21 |
+| DCM - anti-ground<br>`[4]646+KKK` | 0+7 | 4 | 55 | - | -39° | No hit · Cinematic · Inv 1-10 full | 65 | - | 21 |
 
 ## Other
 
@@ -123,4 +123,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.

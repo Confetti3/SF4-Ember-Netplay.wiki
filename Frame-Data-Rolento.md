@@ -62,14 +62,14 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
 | Trick Rod<br>`6+MK` | 17 | 4 | 12 | +1° | -2 | Whiffs cr. · Land 19 | 32 | 17 | 14 |
-| 92mk<br>`j.2MK` | 6 | 22 | 45 | -48 | -52 | Air | - | 19 | 15 |
-| 82mk<br>`nj.2MK` | 6 | 22 | 45 | -48 | -36 | Air | - | 19 | 15 |
+| Spike Rod<br>`j.2MK` | 6 | 22 | 45 | -48 | -52 | Air | - | 19 | 15 |
+| Spike Rod<br>`nj.2MK` | 6 | 22 | 45 | -48 | -36 | Air | - | 19 | 15 |
 
 ## Throws
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Throw N<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
+| Stinger<br>`5+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 | Deadly Package<br>`4+LP+LK` | 3 | 2 | 20 | - | - |  | 24 | - | - |
 
 ## Specials
@@ -78,14 +78,14 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
 | EX Mekong Delta Attack (Roll)<br>`5+PPP` | - | - | - | - | - | No hit · Inv 1-11 full | 35 | - | - |
 | Escape Lmh<br>`214+K` | - | - | - | - | - | No hit · Land 1 | 64 | - | - |
-| Patriot Circle<br>`236+LP` | 14 | 10 | 22 | +1° | -3° |  | 45 | 28 | 24 |
-| Patriot Circle<br>`236+MP` | 16 | 10 | 24 | -1° | -4° |  | 49 | 28 | 25 |
-| Patriot Circle<br>`236+HP` | 18 | 10 | 24 | -1° | -6° |  | 51 | 28 | 23 |
+| Patriot Circle LP<br>`236+LP` | 14 | 10 | 22 | +1° | -3° |  | 45 | 28 | 24 |
+| Patriot Circle MP<br>`236+MP` | 16 | 10 | 24 | -1° | -4° |  | 49 | 28 | 25 |
+| Patriot Circle HP<br>`236+HP` | 18 | 10 | 24 | -1° | -6° |  | 51 | 28 | 23 |
 | EX Patriot Circle<br>`236+PP` | 12 | 19 | 21 | KD | -7° |  | 51 | - | 17 |
-| Mekong Delta Escape<br>`214+KK` | - | - | - | - | - | No hit · Inv 1-32 full · Land 1 | 64 | - | - |
-| Airraid Roll L<br>`214+LP` | - | - | - | - | - | No hit | 22 | - | - |
-| Airraid Roll M<br>`214+MP` | - | - | - | - | - | No hit | 36 | - | - |
-| Airraid Roll H<br>`214+HP` | - | - | - | - | - | No hit | 47 | - | - |
+| EX Mekong Delta Escape<br>`214+KK` | - | - | - | - | - | No hit · Inv 1-32 full · Land 1 | 64 | - | - |
+| Mekong Delta Escape LP<br>`214+LP` | - | - | - | - | - | No hit | 22 | - | - |
+| Mekong Delta Escape MP<br>`214+MP` | - | - | - | - | - | No hit | 36 | - | - |
+| Mekong Delta Escape HP<br>`214+HP` | - | - | - | - | - | No hit | 47 | - | - |
 | Airraid Roll EX<br>`214+PP` | - | - | - | - | - | No hit · Inv 1-10 strike+projectile, 11-39 projectile | 45 | - | - |
 | Stinger Jump<br>`623+LK` | - | - | - | - | - | No hit · Inv 1-29 projectile · Land 7 | 52 | - | - |
 | Stinger Jump<br>`623+MK` | - | - | - | - | - | No hit · Inv 1-29 projectile | 54 | - | - |
@@ -119,4 +119,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.

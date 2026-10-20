@@ -84,16 +84,16 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Shikusen LK<br>`j.214LK` | 14 | 1 | 17 | KD | -2 | Air | - | - | 16 |
 | Shikusen MK<br>`j.214MK` | 14 | 1 | 18 | KD | -3 | Air | - | - | 16 |
 | Shikusen HK<br>`j.214HK` | 14 | 1 | 19 | KD | -4 | Air | - | - | 16 |
-| Shikkushen Ex3<br>`j.214LK+HK` | 14 | 1 | 14 | KD | +3 | Air | - | - | 18 |
-| Shikkushen Ex2<br>`j.214MK+HK` | 14 | 1 | 14 | KD | +3 | Air | - | - | 18 |
-| Shikkushen Ex1 LM<br>`j.214LK+MK` | 14 | 1 | 14 | KD | +3 | Air | - | - | 18 |
+| EX Shikusen<br>`j.214LK+HK` | 14 | 1 | 14 | KD | +3 | Air | - | - | 18 |
+| EX Shikusen<br>`j.214MK+HK` | 14 | 1 | 14 | KD | +3 | Air | - | - | 18 |
+| EX Shikusen<br>`j.214LK+MK` | 14 | 1 | 14 | KD | +3 | Air | - | - | 18 |
 | Senpusha LK<br>`214+LK` | 7 | 3(1)4 | 21 | +1° | -4 | Whiffs cr. | 35 | 26 | 21 |
 | Senpusha MK<br>`214+MK` | 9 | 3(1)4(6)3(1)3 | 26 | KD | -8° |  | 55 | - | 21 |
 | Senpusha HK<br>`214+HK` | 14 | 3(1)4(6)3(1)3 | 29 | KD | -11° |  | 63 | - | 21 |
 | EX Senpusha<br>`214+KK` | 7 | 6 hits ⁽ᵗ⁾ | 32 | KD | -15° | Inv 1-7 full, 8 throw+projectile, 9-46 projectile | 73 | - | 20 |
-| Hujin EX H<br>`236+LK+HK` | 13 | - | 26 | KD | +5 | Proj | 39 | - | 24 |
-| Hujin EX M<br>`236+MK+HK` | 15 | - | 24 | KD | +7° | Proj | 39 | - | 24 |
-| Hujin EX L<br>`236+LK+MK` | 13 | - | 26 | KD | +5° | Proj | 39 | - | 24 |
+| EX Fuhajin<br>`236+LK+HK` | 13 | - | 26 | KD | +5 | Proj | 39 | - | 24 |
+| EX Fuhajin<br>`236+MK+HK` | 15 | - | 24 | KD | +7° | Proj | 39 | - | 24 |
+| EX Fuhajin<br>`236+LK+MK` | 13 | - | 26 | KD | +5° | Proj | 39 | - | 24 |
 
 Full active timing ⁽ᵗ⁾:
 
@@ -134,4 +134,4 @@ Full active timing ⁽ᵗ⁾:
 | Focus Attack in a cancel (released early)<br>`5]LP+MP+HP+LK+MK+HK[` | 11 | 2 | 35 | -21 | -21 |  | 47 | 16 | 16 |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.

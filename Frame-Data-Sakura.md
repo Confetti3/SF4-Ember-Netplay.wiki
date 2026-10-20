@@ -75,8 +75,8 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
 | Hadoken<br>`236+P` | 15 | - | 33 | -3 | -7 | Proj | 48 | 31 | 27 |
-| Hadoken Lv2<br>`236+LP+MP` | 15 | - | 29 | KD | 0° | Proj | 44 | - | 22 |
-| Hadoken Lv3<br>`236+MP+HP` | 15 | - | 29 | KD | 0° | Proj | 44 | - | 22 |
+| EX Hadoken<br>`236+LP+MP` | 15 | - | 29 | KD | 0° | Proj | 44 | - | 22 |
+| EX Hadoken<br>`236+MP+HP` | 15 | - | 29 | KD | 0° | Proj | 44 | - | 22 |
 | EX Hadoken<br>`236+LP+HP` | 15 | - | 29 | KD | 0° | Proj | 44 | - | 22 |
 | Shunpukyaku LK<br>`214+LK` | 16 | 6 | 15 | +4° | 0° |  | 36 | 25 | 21 |
 | Shunpukyaku MK<br>`214+MK` | 17 | 3(8)6 | 18 | +1° | -3 | Whiffs cr. · Land 19 | 51 | 25 | 21 |
@@ -138,4 +138,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.

@@ -99,7 +99,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 Full active timing ⁽ᵗ⁾:
 
-- Dead End Irony `236236+LK`: `9(14)3(12)3(19)6(19)6(24)3(14)1`
+- Dead End Irony `236236+LK`: `9(14)3(12)3(19)6(19)6(24)3(14)4`
 - Dead End Irony `236236+MK`: `9(14)3(12)3(19)7(13)13(4)6(14)10(8)3`
 - Dead End Irony `236236+HK`: `6(26)4(11)4(18)6(19)6(24)3(14)7`
 
@@ -129,4 +129,4 @@ Full active timing ⁽ᵗ⁾:
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.

@@ -74,22 +74,22 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| SC L<br>`236+LP` | 15 | - | 30 | 0° | -3° | Proj | 45 | 31 | 28 |
-| SC M<br>`236+MP` | 17 | - | 27 | +3° | 0° | Proj | 44 | 31 | 28 |
-| SC H<br>`236+HP` | 23 | - | 20 | +10° | +7° | Proj | 43 | 31 | 28 |
-| SC EX<br>`236+PP` | 9 | - | 29 | +4° | +2° | Proj | 38 | 28 | 24 |
-| Whip L<br>`214+LP` | 12 | 2 | 21 | +2° | -4° |  | 34 | 25 | 19 |
-| Whip M<br>`214+MP` | 15 | 2 | 21 | +2° | -4° |  | 37 | 25 | 19 |
-| Whip H<br>`214+HP` | 17 | 2 | 21 | +2° | -4° |  | 39 | 25 | 19 |
-| Whip EX<br>`214+PP` | 13 | 3 | 21 | +1° | -3° |  | 36 | 25 | 21 |
-| Love_L<br>`214+LK` | 27 | 5 | 16 | +4° | -1 | Land 15 | 47 | 25 | 20 |
-| Love_M<br>`214+MK` | 27 | 5 | 16 | +4° | -1 | Whiffs cr. · Land 15 | 47 | 25 | 20 |
-| Love_H<br>`214+HK` | 27 | 5 | 16 | +4° | -1 | Whiffs cr. · Land 15 | 47 | 25 | 20 |
-| Love_EX<br>`214+KK` | 22 | 5 | 15 | - | - | No hit · Inv 1-26 projectile | 41 | - | - |
-| Kiss L<br>`623+LK` | 5 | 2(3)1 | 51 | KD | -41 | Inv 1-4 full, 5-6 throw | 61 | - | 16 |
-| Kiss M<br>`623+MK` | 4 | 2(4)2 | 54 | KD | -46° | Inv 1-5 full | 65 | - | 16 |
-| Kiss H<br>`623+HK` | 10 | 3(6)3(3)3 | 56 | KD | -58° | Inv 1-11 strike | 83 | - | 16 |
-| Kiss EX<br>`623+KK` | 4 | 5(1)3(1)3 | 50 | KD | -36° | Inv 1-12 full | 66 | - | 21 |
+| Aeolus Edge LP<br>`236+LP` | 15 | - | 30 | 0° | -3° | Proj | 45 | 31 | 28 |
+| Aeolus Edge MP<br>`236+MP` | 17 | - | 27 | +3° | 0° | Proj | 44 | 31 | 28 |
+| Aeolus Edge HP<br>`236+HP` | 23 | - | 20 | +10° | +7° | Proj | 43 | 31 | 28 |
+| EX Aeolus Edge<br>`236+PP` | 9 | - | 29 | +4° | +2° | Proj | 38 | 28 | 24 |
+| Whip of Love LP<br>`214+LP` | 12 | 2 | 21 | +2° | -4° |  | 34 | 25 | 19 |
+| Whip of Love MP<br>`214+MP` | 15 | 2 | 21 | +2° | -4° |  | 37 | 25 | 19 |
+| Whip of Love HP<br>`214+HP` | 17 | 2 | 21 | +2° | -4° |  | 39 | 25 | 19 |
+| EX Whip of Love<br>`214+PP` | 13 | 3 | 21 | +1° | -3° |  | 36 | 25 | 21 |
+| Whip of Love LK<br>`214+LK` | 27 | 5 | 16 | +4° | -1 | Land 15 | 47 | 25 | 20 |
+| Whip of Love MK<br>`214+MK` | 27 | 5 | 16 | +4° | -1 | Whiffs cr. · Land 15 | 47 | 25 | 20 |
+| Whip of Love HK<br>`214+HK` | 27 | 5 | 16 | +4° | -1 | Whiffs cr. · Land 15 | 47 | 25 | 20 |
+| EX Love Me Tender<br>`214+KK` | 22 | 5 | 15 | - | - | No hit · Inv 1-26 projectile | 41 | - | - |
+| Kissed by a Goddess LK<br>`623+LK` | 5 | 2(3)1 | 51 | KD | -41 | Inv 1-4 full, 5-6 throw | 61 | - | 16 |
+| Kissed by a Goddess MK<br>`623+MK` | 4 | 2(4)2 | 54 | KD | -46° | Inv 1-5 full | 65 | - | 16 |
+| Kissed by a Goddess HK<br>`623+HK` | 10 | 3(6)3(3)3 | 56 | KD | -58° | Inv 1-11 strike | 83 | - | 16 |
+| EX Kissed by a Goddess<br>`623+KK` | 4 | 5(1)3(1)3 | 50 | KD | -36° | Inv 1-12 full | 66 | - | 21 |
 
 ## Super
 
@@ -107,7 +107,7 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Poison Kiss<br>`6321463214+PPP` | 0+2 | 4 | 79 | - | - | No hit · Cinematic | 84 | - | - |
+| Poison Kiss<br>`6321463214+PPP` | 0+2 | 4 | 79 | - | - | No hit · Cinematic · Inv 1-5 strike+projectile | 84 | - | - |
 
 ## Other
 
@@ -119,4 +119,4 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Taunt<br>`5+HP+HK` | - | - | - | - | - |  | 45 | - | - |
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.

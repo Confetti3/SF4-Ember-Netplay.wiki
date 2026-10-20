@@ -53,9 +53,9 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Shootdown Backbreaker<br>`623+LK` | 5 | 8 | 54 | - | - | Land 29 | 66 | - | - |
 | Shootdown Backbreaker<br>`623+MK` | 9 | 9 | 44 | - | - | Land 24 | 61 | - | - |
 | Shootdown Backbreaker<br>`623+HK` | 12 | 12 | 41 | - | - | Land 28 | 64 | - | - |
-| EX Shootdown Backbreaker<br>`623+KK` | 5 | 7 | 55 | - | - | Inv 1-5 strike+projectile · Land 29 | 66 | - | - |
+| Shootdown Backbreaker<br>`623+KK` | 5 | 7 | 55 | - | - | Inv 1-5 strike+projectile · Land 29 | 66 | - | - |
 | Ultra Throw<br>`63214+K` | 7 | 2 | 52 | - | - |  | 60 | - | - |
-| EX Ultra Throw<br>`63214+KK` | 4 | 2 | 52 | - | - |  | 57 | - | - |
+| Ultra Throw<br>`63214+KK` | 4 | 2 | 52 | - | - |  | 57 | - | - |
 | Moonsault Press<br>`360+LP` | 2 | 2 | 53 | - | - |  | 56 | - | - |
 | Moonsault Press<br>`360+MP` | 2 | 2 | 51 | - | - |  | 54 | - | - |
 | Moonsault Press<br>`360+HP` | 2 | 2 | 47 | - | - |  | 50 | - | - |
@@ -67,13 +67,13 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Palm L<br>`214+LP` | 15 | 4 | 12 | +9° | +1° |  | 30 | 25 | 17 |
-| Palm M<br>`214+MP` | 19 | 4 | 6 | +18° | +7° |  | 28 | 28 | 17 |
-| Palm H<br>`214+HP` | 24 | 4 | 5 | +21° | +8° |  | 32 | 30 | 17 |
-| Palm EX<br>`214+PP` | 17 | 3 | 7 | +16° | +12° |  | 26 | 25 | 21 |
-| Monster Lariat<br>`236+LK` | 14 | 3 | 29 | KD | -11° |  | 45 | - | 21 |
-| Monster Lariat<br>`236+MK` | 52 | 3 | 29 | KD | -11° |  | 83 | - | 21 |
-| Monster Lariat<br>`236+HK` | 92 | 3 | 29 | KD | -11° |  | 123 | - | 21 |
+| Giant Palm Bomber LP<br>`214+LP` | 15 | 4 | 12 | +9° | +1° |  | 30 | 25 | 17 |
+| Giant Palm Bomber MP<br>`214+MP` | 19 | 4 | 6 | +18° | +7° |  | 28 | 28 | 17 |
+| Giant Palm Bomber HP<br>`214+HP` | 24 | 4 | 5 | +21° | +8° |  | 32 | 30 | 17 |
+| EX Giant Palm Bomber<br>`214+PP` | 17 | 3 | 7 | +16° | +12° |  | 26 | 25 | 21 |
+| Monster Lariat LK<br>`236+LK` | 14 | 3 | 29 | KD | -11° |  | 45 | - | 21 |
+| Monster Lariat MK<br>`236+MK` | 52 | 3 | 29 | KD | -11° |  | 83 | - | 21 |
+| Monster Lariat HK<br>`236+HK` | 92 | 3 | 29 | KD | -11° |  | 123 | - | 21 |
 | EX Monster Lariat<br>`236+KK` | 44 | 3 | 22 | KD | -5 |  | 68 | - | 20 |
 
 ## Super
@@ -81,14 +81,14 @@ Frames at 60 per second, against a standing opponent at point blank. **°** also
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
 | Hammer Mountain<br>`236236+LP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
-| Mountain M<br>`236236+MP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
-| Mountain H<br>`236236+HP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
+| Hammer Mountain<br>`236236+MP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
+| Hammer Mountain<br>`236236+HP` | 1+128 | 1 | - | - | - | No hit · Inv 1-173 full | - | - | - |
 
 ## Ultra 2
 
 | Move | Startup | Active | Recovery | On hit | On block | Notes | Total | Hitstun | Blockstun |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---:|
-| Uc2 Megaton<br>`236236+KKK` | 0+5 | 6(114)6 | - | - | - | No hit · Cinematic · Inv 1-10 full, 12-130 full | - | - | - |
+| Megaton Press<br>`236236+KKK` | 0+5 | 6(114)6 | - | - | - | No hit · Cinematic · Inv 1-10 full, 12-130 full | - | - | - |
 
 ## Other
 
@@ -113,4 +113,4 @@ Our number comes from the game files and was checked in the game where marked ab
 </details>
 
 ---
-Generated 2026-10-20 from the game's own files by Ember's battle simulator (build 715c0b252c5c). Do not edit this page: it is rebuilt from the data.
+Generated 2026-10-20 from the game's own files by Ember's battle simulator (build e37dd0c9732a). Do not edit this page: it is rebuilt from the data.
