@@ -4,6 +4,11 @@
 
 You need **Windows 10 or later (x64)**, an owned **Steam copy of Ultra Street Fighter IV**, and the **latest Microsoft Visual C++ x86 runtime** (the launcher will not start with an older one and offers the download). The game is not included.
 
+> [!NOTE]
+> **Coming soon ([PR #90](https://github.com/Confetti3/SF4-Ember-Netplay/pull/90), [PR #108](https://github.com/Confetti3/SF4-Ember-Netplay/pull/108), [PR #133](https://github.com/Confetti3/SF4-Ember-Netplay/pull/133))**
+>
+> You need **Windows 10 or later (x64)**, an owned **Steam copy of Ultra Street Fighter IV**, and the **latest Microsoft Visual C++ x86 runtime** (the launcher will not start with an older one and offers the download). The game is not included. On a Steam Deck, follow the [Steam Deck guide](Steam-Deck) instead.
+
 1. For a fresh installation, [download the complete v1.3.1 ZIP](https://github.com/Confetti3/SF4-Ember-Netplay/releases/download/v1.3.1/sf4-ember-netplay-1.3.1.zip) and its [SHA-256 checksum](https://github.com/Confetti3/SF4-Ember-Netplay/releases/download/v1.3.1/sf4-ember-netplay-1.3.1.zip.sha256). Choose a release package, not GitHub's source-code download. Alternatively, [setup.exe](https://github.com/Confetti3/SF4-Ember-Netplay/releases/download/v1.3.1/sf4-ember-netplay-1.3.1-setup.exe) installs Ember into an empty folder with a Start menu entry and an uninstaller.
 2. Extract everything into a **new writable folder**. Keep your old launcher installation separate; moving from the legacy launcher to Ember is a fresh install.
 3. Run `preflight.cmd`, then `Launcher.exe`. Successful startup goes directly to the game. If needed, select the folder containing `SSFIV.exe` in launch recovery.
@@ -25,6 +30,12 @@ No VPS account or manual port configuration is required. Iroh can use public rel
 | Chat (in a room) | none | View | none |
 
 Back returns through menus, and from Home it hides Ember. On your own table card in a room, Back leaves your seat or queue place at once. Leaving the room itself requires the explicit **Leave room** action. Use **Play offline** for native game menus. More detail: [controller guide](Controllers-and-Menus).
+
+
+> [!NOTE]
+> **Coming soon ([PR #105](https://github.com/Confetti3/SF4-Ember-Netplay/pull/105))**
+>
+> **Online → LAN play** finds rooms on the same local network. Host a LAN room or select one from the list; the room transport uses direct local connections without an internet relay. See [LAN setup, design and test coverage](https://github.com/Confetti3/SF4-Ember-Netplay/blob/nightly/docs/design/LAN_ROOMS.md).
 
 ## Settings, updates and legacy builds
 

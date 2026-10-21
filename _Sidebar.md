@@ -31,3 +31,8 @@
 - [Input Lag](Input-Lag)
 - [Saving Logs](Saving-Logs)
 - [Windows Defender](Windows-Defender)
+
+**More guides**
+
+- [Linux](Linux)
+- [Steam Deck](Steam-Deck)
