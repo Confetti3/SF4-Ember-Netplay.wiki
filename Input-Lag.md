@@ -5,13 +5,21 @@ The arcade version runs fullscreen at a fixed 60 frames a second. The Steam vers
 ## Ember settings
 
 - **VSync is forced off.** The game's own frame limiter keeps it at 60 frames a second, so no queue of finished frames adds delay.
-- **Faster display (1 frame less)**, under Settings > PLAYER & CONTROLLER, is on by default and turns off the game's rendering thread, which shows each frame a frame late. Turn it off only if the game drops below 60 fps. Changes apply the next time the game starts.
-- **Lower input lag** and **Less keyboard lag**, on the same page, are experimental and start off. Their in-game descriptions say what each removes.
-- **Input delay** in a room adds the most delay online. Auto picks it from the ping; a lower manual value means more rollback.
+- **Faster display (1 frame less)**, under Settings > Interface > Screen and text, is on by default and turns off the game's rendering thread, which shows each frame a frame late. Turn it off only if the game drops below 60 fps. Changes apply the next time the game starts.
+
+  ![Player and controller settings](images/guides/user_netplay/player-controller.webp)
+
+- **Lower input lag** and **Less keyboard lag**, under Settings > Controls > Advanced, are experimental and start off. Their in-game descriptions say what each removes.
+- **Input delay** in a room adds the most delay online. Auto picks it from the ping; a lower manual value means more rollback, mostly for your opponent. Opponent's delay sets the least your opponent plays at, Safe (one frame, two with Lower input lag on) unless you choose 1 to 5 (2 to 5 with Lower input lag on). 0 is not offered: it makes every opponent stutter. One frame is the floor of every room game, two when both players have Lower input lag on, and 5 is the most anyone can choose.
+- **Auto style**, under Settings > Gameplay > Gameplay defaults while Input delay is Auto, decides how Auto turns the connection check into a delay. **Balanced** (the default) keeps 1 to 3 frames. **Responsive** takes one frame less, 1 to 2, for less delay and more rollback. **Smooth** takes one frame more, 1 to 4, for less rollback.
+- **Room input delay**, on Create room, is **Same for both** (every game plays at the higher of the two players' delays) or **Each player's own** (each plays at the delay they chose, and the other side's rollback makes up the difference). It stays for as long as the room is open.
 
 ## Game and PC settings
 
 - **Frame Rate FIXED and Anti-Aliasing NONE**, as Ember's launch card asks.
+
+  ![The game's Graphics settings with Framerate FIXED and Antialiasing NONE](images/guides/input_lag/game-options.webp)
+
 - **Full Screen OFF.** On Windows 10 and 11 the game's Full Screen is still composed by Windows and queues frames; on a test PC a frame took about 38 ms to reach the screen against 24 ms in a window. A window also lets "Play in the background" work.
 - **Refresh Rate:** the highest your screen offers. With VSync off, a 120 or 144 Hz screen shows each frame sooner than a 60 Hz one; the game still runs at 60 frames a second.
 - **FreeSync or G-Sync**, if your screen supports it, turned on in both the monitor's menu and the graphics driver. The screen then refreshes as each frame arrives, with no tearing and no VSync delay. Its range must include 60 Hz. It may not work in a window; if it does not, Full Screen with it can be the better choice, which the measuring below can settle.
@@ -22,3 +30,7 @@ The arcade version runs fullscreen at a fixed 60 frames a second. The Steam vers
 ## Measuring
 
 To compare two setups, film the screen and your controller together with a phone's slow-motion mode. Count frames from the button going down to the character moving, repeat it about ten times and compare the averages. Use the same screen, controller and move each time.
+
+---
+
+[Previous: Troubleshooting](Troubleshooting) | [Home](Home) | [Next: Saving Logs](Saving-Logs)

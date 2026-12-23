@@ -1,5 +1,29 @@
 ![Integrations](images/banner-Integrations.svg)
 
+<details>
+<summary><b>On this page</b></summary>
+
+- [What exists today](#what-exists-today)
+- [Run a local bridge](#run-a-local-bridge)
+- [Link a player](#link-a-player)
+- [Create and decide matches](#create-and-decide-matches)
+- [Matches played in Ember](#matches-played-in-ember)
+- [Match watch](#match-watch)
+- [Discord sign-in (optional)](#discord-sign-in-optional)
+- [Sign-in sites (optional)](#sign-in-sites-optional)
+- [Testing the desk](#testing-the-desk)
+- [Bracket sites (Challonge, start.gg, your own)](#bracket-sites-challonge-startgg-your-own)
+- [BluMint](#blumint)
+- [Connection settings](#connection-settings)
+- [Run a lobby (first-to-N, king of the hill)](#run-a-lobby-first-to-n-king-of-the-hill)
+- [Run a tournament (brackets and round robin)](#run-a-tournament-brackets-and-round-robin)
+- [Player records](#player-records)
+- [Receive events](#receive-events)
+- [Discord and Twitch](#discord-and-twitch)
+- [TypeScript SDK](#typescript-sdk)
+
+</details>
+
 Ember's tournament bridge is a provider-neutral web service. Tournament
 platforms, organizers and bots talk to it over one HTTP and event contract,
 and it never relays gameplay. This guide covers what works in this branch:
@@ -77,6 +101,11 @@ nginx site, a daily backup and `setup.sh`.
 stays open (24 when absent; 1 to 336, which is 14 days). See "Matches nobody
 plays" below.
 
+`replay_retention` prunes old sets' replays, which are kept forever when it
+is absent: `{ "days": 90, "backup": "replay-backup" }` removes a set's replays
+once the set has not changed for `days` (at least 30), after writing its pack
+to `backup` when set. See `docs/design/TOURNAMENT_DESK.md` 4b.
+
 ## Link a player
 
 1. Your service, having verified who the user is, creates a link intent:
@@ -85,6 +114,9 @@ plays" below.
    expires after five minutes.
 2. The player enters the code in Ember (Profile, Ember ID, Linked accounts).
    Ember's helper proves it holds the key and submits a claim.
+
+   ![Ember ID, with Tournament matches and Linked accounts](images/guides/integrations/ember-id.webp)
+
 3. Your service shows the claim's fingerprint (`GET /v1/link-intents/{id}`)
    next to the one Ember shows, and when the user confirms it, approves that
    exact claim: `POST /v1/link-intents/{id}/approve` with the claim ID, the
@@ -182,6 +214,9 @@ and the game reports it:
    (Settings > Ember ID), or from your Play button (below). The first player's
    game opens a room and the second joins it. Only the two assigned players
    can be in that room, and the room plays the set length you chose.
+
+   ![Home with a tournament match waiting under Tournament matches](images/guides/integrations/play-button.webp)
+
 2. Before each game both games ask the bridge for permission to start it, and
    the game starts only when both have it. You see `match.room.ready` once
    the room is published, then `match.attempt.authorized` for each game.
@@ -204,21 +239,51 @@ Both players need the same Ember build; the second player's game is refused
 with `incompatible_build` otherwise. `required_build_id` is your label for the
 build and is not checked against the game.
 
+A game claims its match again to renew its place, and every claim's answer can
+carry the room's signed binding. A bridge that lists `matches.claim_unchanged`
+in its capabilities `features` lets a claim carry `held_binding`, the digest
+(unpadded base64url SHA-256 of the binding's canonical bytes) of the binding
+the helper already holds and has verified. If the room's binding is still
+exactly that one, the answer has the role `unchanged`, with the `room_id` and
+`invitation` and without the binding; otherwise it is the usual `room` answer.
+A helper that does not send `held_binding` gets the answer it always got, and
+an older helper, which refuses a role it does not know, never sees
+`unchanged`. A binding's `issued_at` is the time the room was published, so a
+renewal that changes nothing repeats the same binding.
+
+### Who is ready
+
+`GET /v1/matches/{id}` carries `ready`: the Ember IDs of the fighters who
+pressed Ready at the match's table, as each one's Ember last said while it
+stays connected to the match. A fighter who takes Ready back, or whose Ember
+stops claiming the match, is left out. Both listed means the next game starts,
+or waits only for a start hold to let go.
+
 ### A Play button
 
 The answer to `POST /v1/matches`, and `GET /v1/matches/{id}`, carry the
 match's `play_url`: `https://embernetplay.link/m#<bridge id>/<match id>`. It is
 the same for both players and safe to put in messages: only the match's two
 assigned Ember IDs can claim the match, and anyone else's Ember finds no such
-match in their list. The link itself does not expire, so you can store it;
-the match it opens does if nobody plays it (see "Matches nobody plays").
+match in their list. You can store the link, but it plays only while its
+match is open; a match nobody plays ends by itself (see "Matches nobody
+plays"). Once the match is completed, cancelled, failed or expired, the page
+says the match is over and asks for the newest link instead of opening Ember,
+and an Ember still in the match's room leaves it within about 10 seconds, or
+once the game on screen ends (a minute at most). The page learns this from
+`GET /v1/matches/{id}/link`, which needs no credential and answers only
+`{"over": true}` or `{"over": false}` (`404` for a match the bridge does not
+have).
 
 The page asks the player to choose Open in Ember, which hands Ember
-`ember://tournament/open?bridge=...&match=...`. Below that it shows how to get
-Ember when it is not installed yet (download, start it once, come back to the
-same link), so your site needs no explanation of its own. Ember opens the
-Tournament matches screen on that match and the player presses Play there; a
-player in a game or a room is never moved. Where the `ember:` link does not
+`ember://tournament/open?bridge=...&match=...`, and opens it by itself in a
+browser where Ember opened from the page before. Below that it shows how to
+get Ember when it is not installed yet (download, start it once, come back to
+the same link), and on a phone it asks the player to open the link on their
+PC, so your site needs no explanation of its own. Ember opens the Tournament
+matches screen on that match and, for a player who is free, joins the match's
+room by itself; a player in a game or a room is never moved, and presses Play
+there later. Where the `ember:` link does not
 open Ember (Linux browsers, or a PC where Ember has not been started yet), the
 page's Copy link and Paste match link on that screen do the same, or the player
 picks the match from the list.
@@ -246,9 +311,10 @@ connection that does nothing changes nothing:
 - At most 6 watchers watch one match, staff included. A staff watcher can take
   the place of a link holder when the match is full.
 
-BluMint's connections cannot be opened to watchers: every write below answers
-`403 forbidden` with `details.reason` `connection_fixed`, and `spectators` in
-BluMint's create request stays ignored.
+BluMint's connections are always open to link holders, up to 2 a match, and
+have no staff or denials: every write below answers `403 forbidden` with
+`details.reason` `connection_fixed`, the read reports `link_holders` as
+`true`, and `spectators` in BluMint's create request stays ignored.
 
 **Address exposure.** A watcher joins the players' room, and the members of a
 room can learn each other's public IP addresses when Iroh finds a direct path.
@@ -486,7 +552,14 @@ ten starts an hour. A sign-in costs two requests (the token exchange and the
 user read), and the bridge spends at most `monthly_request_budget` per
 calendar month and `daily_request_budget` per day, both in UTC and counted in
 the database: it takes a sign-in's two before the exchange, so one the site
-refuses still counts both. At either budget a start answers `sign_in_busy`
+refuses still counts both. Organizer actions on the desk (listing, creating,
+starting and deleting tournaments, refreshing a grant) and sign-ups through
+Ember spend from the same budgets: one request each, two to delete a
+tournament (Challonge may need a reset first). No one caller spends more than
+half of a day: each Ember ID, for its own sign-ins, sign-ups and desk
+actions, and the web desk's site sign-ins together, so one player or one
+busy event cannot use up the day for everyone. At either budget, or a
+caller's half, a start answers `sign_in_busy`
 (503, retryable, with `Retry-After` until the next UTC day for the daily
 budget) and a sign-in already started ends with a page asking the player to
 try again later. Starts are also limited to `starts_per_hour` across the
@@ -536,6 +609,283 @@ live site's `username_rule` (its characters, length or case) or its
 by username miss them (a site switched to `username` stored no usernames to
 match) until each player connects that account again. Plan such a change
 like a new site, and ask players to reconnect.
+
+### Organizer sign-in
+
+A site definition with an `organizer` block also lets a tournament organizer
+sign in to run their events through Ember (docs/design/TOURNAMENT_DESK.md):
+
+```json
+"organizer": {
+  "scope": "user.identity tournament.reporter",
+  "refresh_url": "https://api.start.gg/oauth/refresh"
+}
+```
+
+- `scope`: what the organizer sign-in asks for, in place of the site's
+  `scope`, and in place of a `scope` in `token_params`. Neither start.gg
+  nor Challonge sets scopes on the application's page: each sign-in asks.
+- `refresh_url`: optional, where a refresh token is exchanged when not at
+  `token_url`. On one of `hosts`, like every other URL.
+
+`POST /v1/sites/<id>/organize` starts it (proof action `site.connect` on that
+path), and it connects the account exactly as a player sign-in does. The
+bridge then keeps the access and refresh tokens, sealed with its encryption
+key, as the account's grant, and refreshes them a day before they lapse
+when they are used; a refresh spends from a limited site's budget like a
+sign-in. `GET` on the same path shows the grant's scope and expiry (never
+the tokens), and `DELETE` (proof action `site.remove`) drops it and keeps
+the account. Disconnecting the account or moving it to another Ember ID
+removes the grant; a player sign-in with the same account keeps it.
+
+#### Organizers' own events
+
+With `desk` in `bridge.json` naming a `direct` connection
+(`"desk": { "connection": "desk" }`), an organizer holding a grant runs
+their events on that connection, and `ember-brackets` holds its provider
+credential. The `organizer` block's `tournaments` says how the site lists
+the organizer's events (both shipped definitions have one):
+
+- `method`, `url`, `headers`, `body`: the request, as `user`'s, with the
+  organizer's access token.
+- `list_pointer` (empty for the whole answer), `events_pointer` (optional,
+  each tournament's events), `id_pointer` and `name_pointer` (each event's),
+  `tournament_name_pointer` (optional, shown before the event's name). The
+  ID is what `ember-brackets` takes as `tournament`.
+
+##### Tournament Mode by invitation
+
+With `"invite_only": true` in `desk`, only invited organizers run events:
+everyone else gets 403 with `details.reason` `invite_required` when they ask
+for organizer access on a site, open the web desk from Ember, approve
+another device, or make, change, ready or start an event. Events already
+running stay theirs to run and stop.
+
+The operator hands out invites, each good once:
+
+```sh
+ember-bridge invite bridge.json 3 "Streamer name"   # prints 3 codes, shown only now
+ember-bridge organizers bridge.json                 # who redeemed one, since when, the note
+ember-bridge organizer-remove bridge.json <ember-id>
+```
+
+A code is stored only as a keyed hash. The organizer types it in Ember
+under Online play › Tournaments › Organize › **Invite code**, which shows
+**Ask an Ember admin** until then; the web desk shows how to get in.
+
+- `GET /v1/organizer/access` (player or web desk session):
+  `{ "invite_only", "allowed" }`.
+- `POST /v1/organizer/invites/redeem` (proof action `site.connect` on that
+  path, from the game): `{ "code" }`. A wrong, used or unknown code answers
+  400 with reason `invite_invalid`; five tries an hour per Ember ID.
+
+Routes, all with the organizer's player session:
+
+- `GET /v1/organizer/tournaments?site=<id>`: the events the site lists for
+  them (at most 100), each `{ "id", "name" }`. One request to the site,
+  spent from a limited site's budget.
+- `POST /v1/organizer/events` (proof action `site.connect` on that path),
+  command `{ "site", "tournament", "settings" }`: runs a listed event.
+  `settings` takes `rounds`, `hold`, `active_from`, `active_until` and
+  `mark_underway` as `brackets.json` does, in at most 4096 bytes; the
+  connector checks their values. An event runs once at a time, and an
+  organizer runs at most 8.
+- `POST /v1/organizer/drafts` (`site.connect`), command `{ "title" }`
+  (1 to 100 characters): a draft, which runs and creates nothing. An
+  organizer keeps at most 20.
+- `POST /v1/organizer/events/<id>` (`site.connect`): changes what the
+  command gives: `title`, `starts_at` (seconds, or null), `links` (at most
+  12 `{ "label", "url" }`, https only), `settings`, and for a draft
+  `site` with `tournament`, an event the site lists for them. Also
+  `discord_webhook` (a Discord channel webhook URL, or null) and
+  `post_results` (see Discord calls below).
+- `POST /v1/organizer/events/<id>/create` (`site.connect`), command
+  `{ "site", "fields" }`: creates a draft's event on the site with the
+  organizer's grant, when its definition has `organizer.create`, and gives
+  it to the draft with its page as the first link (`Bracket`). When the
+  site refuses, the answer is 400 with `details.reason` `site_refused` and
+  `details.site_said`, the site's own words (at most 300 characters,
+  nothing of the request), and the bridge logs one line; a refused sign-up
+  answers the same.
+- `POST /v1/organizer/events/<id>/ready` (`site.connect`): a draft with its
+  event and a start time becomes ready; it runs from that time.
+- `GET /v1/organizer/events`: their events that have not ended, each with
+  its `status` (`draft`, `ready` or `running`), title, start time, event,
+  settings and links.
+- `DELETE /v1/organizer/events/<id>` (proof action `site.remove` on that
+  path): deletes a draft, or stops an event. With `{"on_site": true}` it
+  first deletes the site's event, only one Ember created there
+  (`created_on_site` in the listing); when the site refuses, nothing changes
+  and the error carries the site's words.
+- `POST /v1/organizer/events/<id>/start` (proof action `site.connect` on that
+  path): starts a ready event's bracket on its site, with the organizer's
+  grant, when the site's definition has `create.start_url`. The listing's
+  `starts_on_site` says which events take it.
+
+`organizer.create` in a site definition (Challonge's has one; start.gg's
+API creates no events): `url`, `headers`, the JSON `body` to POST,
+`name_pointer` where the title goes, `fields` (each a `pointer` into the
+body and the `values` it takes; every pointer's parent object is in the
+body; an empty value leaves the field to the site; `with` maps a value to
+more pointers to set alongside it, such as the options object Challonge
+requires with round robin and swiss), `id_pointer` into the answer for the event's ID as `tournaments`
+lists it, and optionally `link_pointer` with `link_prefix` for its page and
+`delete_url` (with `{tournament}`) to DELETE an event it created, and
+`start_url` (with `{tournament}`) with `start_body` to PUT to start a
+bracket, and `reset_body` to PUT there first when the site refuses to delete
+a started one (Challonge).
+
+The web desk signs organizers in without the game: `GET
+/web/sign-in/<site>` sends the browser to the site's sign-in (its plain
+`scope`), which comes back through the site's usual callback with its state
+marked `web.`, so no second redirect URI is registered. The account must
+already be connected to an Ember ID from the game; then the browser keeps a
+session cookie (`ember_desk`, HttpOnly, SameSite=Lax, Secure over https)
+that ends 12 hours after the sign-in, or after 2 hours unused. One network
+address starts at most 10 web sign-ins an hour. The organizer routes above
+take that cookie in place of a player session; every change also sends the
+session's CSRF token in `X-Ember-CSRF`, which `GET /web/session` gives with
+the Ember ID, and needs no proof. `POST /web/sign-out` ends it.
+
+The game opens the desk too, in two ways, each marked `from_game` in
+`GET /web/session`:
+
+- In this PC's browser: `POST /v1/web-sessions/handoff` (player session,
+  `site.connect` proof) answers a one-time `token`, lasting two minutes and
+  kept only as a keyed hash; the browser trades it at `GET /desk/h/<token>`
+  for the session cookie.
+- On another device, the other way round, so a code seen on a stream is no
+  use to anyone else: that browser's `POST /web/device` answers a six-digit
+  `code` and sets a secret cookie, both for two minutes, and keeps what the
+  browser is (browser and system, read from its user agent, which is not
+  kept) and when it asked. The game first reads `GET
+  /v1/web-sessions/device?code=…` (player session): `device`,
+  `requested_at` and three `choices` from 10 to 99. The first Ember ID to
+  read a code keeps it; from then on the browser's `GET /web/device`
+  answers `pick`, one of those numbers. The game approves with `POST
+  /v1/web-sessions/approve` (`{"code": …, "number": …}`, player session,
+  `site.connect` proof); a wrong number ends the code (404, `details.reason`
+  `number_wrong`). Once approved, the browser's next poll sets the session
+  cookie, for the browser holding the secret only. One address asks at most
+  10 codes or links in ten minutes, one Ember ID 10 handoffs, reads or
+  approvals, one code 5 reads or approvals. No country is shown: the bridge
+  has no address-to-country data, and looks nothing up elsewhere.
+
+A session from a site sign-in alone is only as safe as the site account, so
+the changes a stolen one must not make refuse it with 403 and
+`details.reason` `needs_game_proof` ("Open the desk from Ember"): starting,
+ending or readying an event, creating it on the site, and changing its
+`discord_webhook`, `public` or `sign_ups`. A session opened from the game,
+and the game itself, make them. Calls, holds, game decisions and draft
+edits work from either.
+
+The game lists the Ember ID's web sessions with `GET /v1/web-sessions`
+(site, browser, `origin` `game` or `site`, `started_at`, `last_used_at`, and `new` until
+`POST /v1/web-sessions/seen`), and `DELETE /v1/web-sessions` with a
+`site.remove` proof signs them all out.
+
+The desk itself is the page at `/desk` on the bridge, built in (`bridge/desk/`:
+one page, its style and script, the emblem and Inter; no outside requests,
+and a policy that allows none). It takes a TO from their linked accounts
+(`GET /web/accounts`: each site's account, organizer grant and what a new
+event there takes; `POST /web/organize/<site>` starts the organizer sign-in
+in a new tab) through a draft, the bracket service and its settings, links
+and ready, to the Discord post to copy. It is laid out for a phone first and
+widens on a tablet or desktop.
+
+`GET /v1/desk/brackets`, with the desk connection's provider credential,
+lists every running event whose organizer still holds a grant, with the
+site, the event, its settings and a fresh `access_token`. An event whose
+organizer dropped their grant waits there until they sign in again.
+`ember-brackets` with `"desk": {}` in its `brackets.json` runs them
+(its README, "Configure"); under Docker it is the `brackets` service in
+`server/ember/docker/compose.yml`.
+
+After each read of a running event, `ember-brackets` sends its sets with
+`PUT /v1/desk/events/{id}/sets` (at most 1024): every set of the bracket
+and every set it tracks, with what it is doing about each. The
+bridge keeps the latest and serves it with each Ember match's score, state
+and players (by their account on the event's site):
+
+- `GET /v1/organizer/events/{id}/sets`, to the event's organizer (game
+  session or web desk), with Ember IDs and match IDs, and each set's
+  `desk_state`: `waiting`, `not_ready`, `called`, `playing`,
+  `needs_review`, `reporting`, `done`, `held` or `needs_organizer`.
+  Each set with an Ember match also has the match's `revision` and its
+  `games` (`attempt_id`, `outcome`, `state`), which a decision from the desk
+  names (`POST .../matches/{match}/adjudications`).
+- `GET /v1/public/events/{id}`, to anyone, only while the organizer has set
+  `"public": true` on the event and has not stopped it: its title, start,
+  links and sets without Ember IDs, match IDs or the winner's site ID (`status` says a set is decided), and `sign_ups_open`.
+
+`/t/{id}` is that event's public page, a phone viewer of its live sets and
+bracket that also lets a signed-in player sign up while sign-ups are open.
+Its title and start (in UTC) are in the page itself for Discord's link
+preview, and the desk's Discord post links to it once the event is public.
+The web desk's Live step shows the same sets with the organizer's actions:
+hold or let go, call again, and the games of a set to decide or void.
+
+The whole bracket is read every 10 minutes (Challonge and start.gg; an
+`http` service shows only its open sets), the open sets at every poll in
+between, so a set decided on the site shows its new state within 10
+minutes. On a paged site the whole read costs a request per page of
+decided sets as well.
+
+Discord calls: with a `discord_webhook` on the event (Server Settings,
+Integrations, Webhooks in Discord; no bot to install), the bridge posts a
+set's call to that channel when the desk creates the set's Ember match and
+each time the organizer calls it again (`POST .../sets/{set}` with
+`"call": true`): the round and phase, first to N, both players (pinged when
+their Discord account is connected to their Ember ID; nobody else can be
+pinged) and the match link. With `post_results`, the score of each set it
+called is posted once the set is done. The webhook is kept sealed and read
+back only masked (`{ "host", "id": "…1234" }`); each set's `call` says when
+it was last posted and whether Discord has it (`pending`, `delivered`,
+`failed`). A 429 is retried after Discord's `Retry-After`; a webhook
+Discord no longer knows fails without retries.
+
+Sign-ups through Ember: on an event Ember created on a site whose
+definition has `organizer.participants` (Challonge's does), the organizer
+sets `"sign_ups": true`. Until the event is ready, a player whose account
+on that site is connected to their Ember ID signs up with
+`POST /v1/events/{id}/sign-up` (game session with a `site.connect` proof,
+or the web desk with its CSRF token), and the bridge adds them to the
+site's event with the organizer's grant, under their site username and
+marked `ember:<Ember ID>`, so `ember-brackets` finds them as it finds any
+participant. Signing up again changes nothing. `DELETE` on the same path
+(`site.remove`) takes them out again before the start; a removal the site
+does not confirm keeps the sign-up so it can be tried again. The event list
+shows `sign_ups` and the `signed_up` count. `organizer.participants` holds
+`url` and `remove_url` (with `{tournament}`, and `{participant}` in the
+second), `headers`, `body`, and `name_pointer`, `username_pointer`,
+`marker_pointer` into the body and `id_pointer` into the answer.
+On a site whose definition says `"accounts": "discord"` (the bracket site,
+docs/design/BRACKET_SITE.md), the player is added under the Discord account
+connected to their Ember ID instead, by its Discord name, with no account
+of the site's own linked.
+
+Event states: a definition's `organizer.tournaments` can point at each
+event's `state` (`state_pointer`) and at the moves its state allows now
+(`actions_pointer`); `GET /v1/organizer/tournaments` then gives each event
+its `state` and `actions`, keeping only moves the definition names in
+`organizer.create.transitions` (each a body PUT to `start_url`, as
+`start_body` is). `POST /v1/organizer/events/{id}/transitions/{name}`, from
+the game with a `site.connect` proof, makes one with the organizer's grant;
+the site's refusal comes back as `site_refused`.
+
+Public replays: for a desk event with `"public": true`, each completed set
+whose Ember match the connector named in its sets is downloadable by
+anyone: `GET /v1/public/matches/{id}/replays.pack` (the set's pack) and
+`GET /v1/public/matches/{id}/replays/{crc}` (one game's `.emberreplay`), and
+`GET /v1/public/matches/{id}/replays` (the pack's header alone: each game's CRC,
+save time and size, in save-time order).
+Any other match answers 404, as one that does not exist.
+
+## Testing the desk
+
+The page's own logic (Discord post, tiers, bracket grouping, counts, title
+length) has unit tests, without a browser:
+`node --test 'server/ember/bridge/desk/test/*.test.js'`.
 
 ## Bracket sites (Challonge, start.gg, your own)
 
@@ -610,7 +960,11 @@ organizer can no longer void a game of the set. A closed match is sent nothing m
 blumint-register <bridge.json> <connection>` registers the three endpoints
 with BluMint, handing over a new provider credential that is never shown.
 Once all three are registered it revokes the callback credential an earlier
-registration handed over; one that fails partway leaves it in place.
+registration handed over; one that fails partway leaves it in place. Naming
+callbacks (`lookup`, `close`, `create`) registers only those and revokes
+nothing, for a platform whose lookup stays on another bridge; a connection
+with `"seating": "by_claim"` then seats the Ember IDs it names without a link
+here, and each player's first claim links them (`linking::seat`).
 `BLUMINT_QUICKSTART.md` is the guide for BluMint's side.
 
 A match BluMint asks for again from a score carries `starting_wins` in its
@@ -948,6 +1302,108 @@ keeps the reply editable for fifteen minutes:
 Opening a room is given up to 45 seconds, since the bridge may need that long
 to start a host.
 
+### Discord `/tournament`
+
+With `brackets` (`{ "base": "https://brackets.ember.fraccie.be", "token":
+"env:NAME" }`, the bracket site's bot token), `discord-register` also
+registers `/tournament` with `signup`, `leave`, `checkin`, `show` and
+`vote`, each taking a tournament `id`. The notifier calls the bracket site with the bot
+token and `X-Discord-User`, the user Discord signed the interaction for, so
+each player acts only as themselves. `signup`, `leave` and `checkin` answer
+privately; `show`, for a member who may manage the server or one of the
+tournament's organizers, posts the tournament to the channel with Sign up,
+Check in and Leave buttons for its state, and a press (`tournament:<what>:<id>`)
+acts for whoever pressed it. `vote`, for the same members, posts a finished
+tournament's vote as a select menu per category with accepted nominations
+(`tournament:pick:<id>:<category>`); a pick is the picker's vote, which they
+may change until the vote closes, and once it closed `vote` posts the
+winners. A player whose Discord is not connected in
+Ember yet is signed up all the same and told to connect it before the
+start (docs/design/BRACKET_SITE.md).
+
+With `"feed": true` in `brackets` (and a channel `webhook_url`), the
+notifier also posts each live tournament's news to that channel: every
+`feed_secs` (default 60) it reads the site's `/live` list and each
+tournament's feed past what it posted, and posts what is new as one
+message, without pings. What it posted is kept in its database.
+
+With `"board": true` as well, each tournament also gets one board message
+in each channel its news goes to: format, players, what is on stream,
+playing now, up next and the latest results, or the podium once it is over.
+It is posted once and edited in place whenever the site's overlay version
+changes (at most once per `feed_secs`), and posted again if someone deletes
+it; pin it once by hand. Each finished set is then one result post (who
+won in words, the score, the fighters when both games reported them, who
+each player plays next or that they are out) in place of its result,
+upset and streak lines, and the bridge's match news for the site's sets
+(created, each score, a drawn game, completed, waiting for review) is left
+out, so a set is one post instead of three to seven; an upset or a streak
+is a line of its set's result post. Cancelled, expired and corrected
+matches are still said. Set calls, reminders and the event's own news
+(sign-ups, check-in, start) are still posted, because an edit pings no
+one, each as a card with the tournament's Bracket button; the players a
+call is for are pinged by the message's text. A set going on stream is its
+own call-out: its players pinged, the casters named, and a Watch button
+to the organizers' stream (without a board, the link bare so Discord
+shows its preview). Link buttons from a channel webhook need
+`with_components=true`, which the notifier sends; they need no bot
+permission. When the site lists a tournament's own webhook that is the
+shared channel's, its news and board go there once.
+
+With `"replays": "https://replays.example/"` (the public replay archive's
+page) as well, a finished set's result post, its line on the board and
+each player's "set over" message get a Replay link to the set on that page
+(`?set=<match>`). The result is posted when the set ends, before its games
+reach the archive, so the notifier asks the site every round
+(`GET /tournaments/<id>/replays/<set>`, served only once the bridge's
+public archive holds the set) and edits the post and the messages once,
+when it answers. A set whose replays have not come after six hours is let
+go.
+
+Award roles are off unless `brackets.roles` names a server (`{ "guild_id":
+"...", "kinds": ["champion", "runner_up", "top_3", "season_champion"],
+"prefix": "Ember" }`). The bot then needs Manage Roles there and
+`discord.interactions.bot_token`. It reads the site's award log
+(`/awards?after=`), makes one role per award kind the first time it needs
+it ("Ember Champion"), and gives it to each award's player who is a member;
+someone not in the server is skipped. It keeps the roles it made in its
+database, never edits or removes a role, and touches no role it did not
+make; a role someone deleted is made again.
+
+Private match messages are off unless `brackets.dms` is `true`. They need
+`discord.interactions.bot_token` and `brackets.bridge_id` (the bridge the
+site's matches are on, `brg_...`, for the play link); the notifier refuses
+to start without them. When a set goes live with its Ember match, a new
+attempt gets a new match, or an organizer calls the set, each player gets
+one private message from the bot. A new attempt is posted nowhere else: its
+feed item (`rematch`) pings no one and the channel news leaves it out.
+
+```
+Your set in **Friday Cup** is ready: **Semifinals**
+**Ann** vs **Bob**
+Play in Ember: https://embernetplay.link/m#brg_.../emt_...
+Or in Ember: Tournaments > My matches > Play.
+Tournament page: <https://brackets.example/t/friday-cup>
+```
+
+The notifier reads each live tournament's feed with its own cursor, apart
+from the channel's, and keeps each message in its database: a restart or a
+feed read again sends nothing twice. A test player gets none. Discord lets
+a bot message only someone who shares a server with it and takes messages
+from it; a refusal (400, 403, 404, such as code 50007) is kept and not
+tried again. A 401 or a bot token that does not resolve is the bot's
+fault, not the player's: every message waits as for a 5xx and the log
+says so once. The notifier also refuses to start with an `env:` bot token
+that is not set. A 429 or a 5xx waits its `Retry-After` and holds the other
+messages as long, at most five a second. Each message carries a nonce that
+Discord enforces, so a retry after a lost answer posts it once. A message not sent within ten
+minutes is dropped, since a late "you're up" is wrong, and so is one read
+more than 15 minutes after its feed item. The notifier tells the site how
+each went (`POST /tournaments/<id>/sets/<set>/dms`), and the desk lists a
+player it did not reach. A report the site refuses with 401 or 403
+(`brackets.token` is not the site's bot token) or a 5xx is kept and sent
+again; the log says so once.
+
 ### Twitch `!room`
 
 With `twitch.room_creator` (the streamer's linked player on the connection)
@@ -980,3 +1436,7 @@ delay as a dropped session.
 
 `sdk/typescript` wraps the API for platform developers and includes
 `verifyWebhook` and `parseEvent`. See its README.
+
+---
+
+[Previous: Testing Tournaments on Nightly](Testing-Tournaments-on-Nightly) | [Home](Home) | [Next: BluMint Quickstart](BluMint-Quickstart)

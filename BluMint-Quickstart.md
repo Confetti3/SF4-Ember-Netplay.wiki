@@ -1,5 +1,19 @@
 ![BluMint Quickstart](images/banner-BluMint-Quickstart.svg)
 
+<details>
+<summary><b>On this page</b></summary>
+
+- [What you get](#what-you-get)
+- [Player lookup](#player-lookup)
+- [Match creation](#match-creation)
+- [Match close](#match-close)
+- [Reports](#reports)
+- [Testing on staging](#testing-on-staging)
+- [Not built yet](#not-built-yet)
+- [Answers from BluMint](#answers-from-blumint)
+
+</details>
+
 Ember is the netplay mod for Ultra Street Fighter IV. The Ember bridge is the
 "game service" in BluMint's game integration guide: it serves BluMint's three
 callbacks (player lookup, match creation, match close) and reports each match
@@ -59,7 +73,17 @@ registration that fails before it leaves lobbies off. BluMint calls them with
 `Authorization: Bearer <credential the bridge issued>`. Once all three calls
 succeed, the bridge revokes the callback credential any earlier registration
 handed over; a registration that fails partway revokes nothing, and running
-it again finishes the change. There is nothing for
+it again finishes the change.
+
+A platform that runs its own bridge for its matches names the callbacks to
+register there: `ember-bridge blumint-register <bridge.json> <connection>
+close create` on its own bridge, while lookup stays registered by the bridge
+its players link Discord on. Its connection sets `"seating": "by_claim"`, so
+its matches seat the Ember IDs that lookup returned with no link on its own
+bridge; each player's first claim on a match links them there. Registering
+only some callbacks revokes nothing, since BluMint may still call the others
+with an earlier credential: the command prints those credentials' IDs, for
+`ember-bridge revoke` once BluMint calls the others elsewhere. There is nothing for
 BluMint to configure for those callbacks. Reports use BluMint's API key, sent
 as `x-api-key`; it is separate from the callback credential.
 
@@ -110,8 +134,9 @@ bridge's `/.well-known/ember-bridge.json`, such as
 
 **Data use.** Ember uses and keeps the IDs BluMint sends, and the Ember IDs
 its lookup returns, only to put those players into matches in BluMint's
-events, to report those matches to BluMint, and to let the event staff who
-chose to watch do so. It shares them with no one else and keeps them secure.
+events, and to report those matches to BluMint. It shares them with no one
+else and keeps them secure. A watcher in a match's room sees its players'
+names there, as in any Ember room.
 
 ## Match creation
 
@@ -150,11 +175,20 @@ The answer:
 { "matchId": "emt_...", "matchUrl": "https://embernetplay.link/m#brg_.../emt_..." }
 ```
 
-Send the returned `matchUrl` to both players. It is the same for both and
-safe to send in your messages: only the two assigned Ember IDs can play the
-match, and anyone else's Ember finds no such match. The link itself does not
-expire, but a match nobody plays does: the bridge ends it 24 hours after you
-created it at the latest (see "Reports").
+Use the returned `matchUrl` as the match's Play button and send it to both
+players. It is a web page that opens Ember on the match, by itself in a
+browser where Ember opened from it before, and otherwise tells the player how
+to get Ember or to open the link on the PC they play on. It is the same for
+both and safe to send in your messages: only the two assigned Ember IDs can
+play the match, and anyone else's Ember finds no such match. The link works
+only while its match is open. Once the set is decided, you close the match, or
+it expires, the page says the match is over and asks for the newest link
+instead of opening Ember, and players still in the match's room in Ember leave
+it within about 10 seconds, or once the game on screen ends (a minute at
+most). A match nobody plays expires 24 hours after you created it at the
+latest (see "Reports"), so close a match as soon as the bracket moves on
+without it: until then its players stay in it, and your next match for them is
+refused with `player_busy`.
 
 Every request under one `Idempotency-Key` answers the match that key made,
 even after the match has ended, for a day. After that the key answers
@@ -362,9 +396,10 @@ so BluMint never receives a second, different result for a match.
    return to BluMint to register again.
 4. **Play:** assigned matches appear automatically, with a notice and a
    **Tournament matches** row on Home, and a list under
-   **Online play > Ember ID > Tournament matches**. Players can also paste
-   the `matchUrl` there. Open the assigned match and press **Play**. Check
-   the reports and the result on BluMint.
+   **Online play > Ember ID > Tournament matches**. A player who opens the
+   `matchUrl` in Ember while free goes straight into the match's room; from
+   the list, they press the match's **Play** row. Players can also paste the
+   `matchUrl` there. Check the reports and the result on BluMint.
 
 ## Not built yet
 
@@ -375,8 +410,12 @@ so BluMint never receives a second, different result for a match.
   staging is registered on the staging bridge.
 - **Tested on real hardware.** Automated tests cover tournament play, but a
   two-PC match on real hardware has not been done yet.
-- **Watching.** `spectators` is sent and not read yet; the listed staff
-  cannot watch a match through Ember.
+- **Watching.** Anyone with an Ember ID who holds a match's `matchUrl` and
+  runs the players' Ember build can watch it from inside its room, up to 2
+  watchers a match. Watchers cannot play or chat. `spectators` is sent and
+  not read yet, so the listed staff get no reserved place.
+  A watcher joins the players' room, so it can learn their public IP
+  addresses when Ember finds a direct path, as any room member can.
 - **Forfeits.** Ember sends no `termination` report, because it has no
   concede action. A player who quits is not reported as a forfeit; the match
   ends as an abort, and BluMint's own hold decides what happens to a player
@@ -394,3 +433,7 @@ so BluMint never receives a second, different result for a match.
    retryable one, carrying `startingWins`.
 4. **Unplayed matches.** An expired match is an abort with `retryable:
    false`, and BluMint's host takes the match.
+
+---
+
+[Previous: Integrations](Integrations) | [Home](Home) | [Next: Troubleshooting](Troubleshooting)

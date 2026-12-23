@@ -1,11 +1,26 @@
 ![Saving Logs](images/banner-Saving-Logs.svg)
 
+<details>
+<summary><b>On this page</b></summary>
+
+- [Save the logs folder](#save-the-logs-folder)
+- [Sending a report from Ember](#sending-a-report-from-ember)
+- [Include the diagnostic export](#include-the-diagnostic-export)
+- [Heap checkpoints for testers](#heap-checkpoints-for-testers)
+- [Send a useful report](#send-a-useful-report)
+- [If something is missing](#if-something-is-missing)
+
+</details>
+
 Save your SF4 Ember Netplay logs immediately after a problem, before launching another session. For an online match issue, **both players should follow these steps on their own PCs**.
 
 ## Save the logs folder
 
 1. Note the approximate time the problem happened and what you were doing, such as joining a table, finishing a match or starting a rematch.
 2. If Ember is still responsive, use **Help & About → Export diagnostics** before leaving the session. Wait for the saved-file message. If the game crashed or the menu is unavailable, continue with the logs below.
+
+   ![Help and About](images/guides/saving_logs/help-about.webp)
+
 3. Close the game and launcher. If `Launcher.exe` or `SSFIV.exe` is still listed in Task Manager, end it. Avoid starting another session until you have saved this one.
 4. Press **Windows + R**, paste the following path, and press **Enter**:
 
@@ -33,9 +48,20 @@ Some files may be absent or older than your latest session. Sending only `sf4e.l
 
 ## Sending a report from Ember
 
-Open **Help & About > Report a problem**, describe what happened, and review
-the preview before choosing **Send**. After a crash, the launcher's message
-offers **Send this report**, which opens the same preview for that crash.
+1. Open **Help & About > Report a problem**.
+2. Select **Comment** and describe what happened.
+
+   ![Report preview with a comment](images/guides/saving_logs/report-comment.webp)
+
+3. Review every part of the preview, then choose **Send** and confirm.
+
+   ![Send confirmation](images/guides/saving_logs/report-send.webp)
+
+4. Keep the report ID; **Copy report ID** copies it.
+
+   ![Report accepted with its report ID](images/guides/saving_logs/report-sent.webp)
+
+After a crash, the launcher's message offers **Send this report**, which opens the same preview for that crash.
 The preview lists every part and its size, the version/build/Windows and crash
 facts, and the redacted log text. Reports include up to the last 192 KiB of
 each available `sf4e.log`, `launcher.log`, `sf4e-crash.log`, and `sf4-net.log`.
@@ -43,11 +69,11 @@ Invitations, tokens, network addresses, emails, your Windows user name and
 profile folder (including its short 8.3 form), your PC name and your player
 name are redacted; review the text for anything else you want to keep private.
 Problem reports require a comment, limited to 2000 characters. The comment is
-sent as written, and a report with a comment always waits for **Send**. Keep
-the copyable report ID after a successful submission.
+sent as written, and a report with a comment always waits for **Send**.
 
-A crash report can include a **Small dump**. It is off for every report until
-you turn it on in that report's preview. It contains unfiltered thread stack
+A crash report includes a **Small dump** when the crash wrote one. It is on
+when a report's preview opens, and you can turn it off there for that report.
+It contains unfiltered thread stack
 bytes and module paths, which can expose private memory, complete credentials
 or invitations, usernames, directory paths and other identifiers. Log
 redaction does not sanitize these bytes. The dump contents are not shown in
@@ -55,15 +81,25 @@ the text preview; the final **Send** confirmation repeats this warning
 whenever the dump is included. Full local dumps are never uploaded. Small
 dumps over 4 MiB are not offered. Raw dumps are kept on Ember's server for up
 to 30 days; processed reports and pending delivery have separate retention.
+If the upload with the dump runs out of time before the server answers, or the
+server says the upload was too slow or too large, the same report is sent once
+more without the dump, from a preview or without asking alike. It still counts
+once, and **Sent reports** shows that no dump went. If the server answered that
+it took the report but the receipt broke off, nothing is sent again: the server
+already holds that report, and **Sent reports** lists it as received without an ID.
 
-Sending crash reports without asking is opt-in. **Settings > Problem reports >
+Sending crash reports without asking is opt-in. **Settings > Account > Privacy >
 Send problem reports** defaults to off. Choosing **Always send** in the
 launcher's crash message, after its confirmation, turns it on and sends that
 crash's report. With it on, the launcher sends each crash's report without
-asking: logs only, never a dump, and at most 3 reports in 24 hours. Every
+asking, with the small dump when the crash wrote one, and at most 3 reports in
+24 hours. A report whose dump is missing still goes, without it. Every
 report sent counts toward that limit, including ones sent from a preview, and
 while the record of sent reports cannot be read nothing is sent without
-asking. Turn it off on the same screen. **Settings > Problem reports > Sent reports** lists each
+asking. Turn it off on the same panel. The setting was saved under a new name
+when reports began to carry the small dump, so a **Send problem reports**
+turned on before that reads as off and the launcher asks again at the next
+crash. **Settings > System > Support > Sent reports** lists each
 report this PC sent, how it went, its report ID, and whether a dump went with
 it.
 
@@ -132,3 +168,7 @@ Use the repository's [Issues page](https://github.com/Confetti3/SF4-Ember-Netpla
 - **An update says recovery is required:** start `Launcher.exe` again; it restores an interrupted update before the game starts. If that fails, extract the matching upgrade package outside the installation and run `Install-Upgrade.ps1 -InstallDir <Ember folder> -RecoverOnly`. If the install folder contains `.ember-update-transaction-v1.json.failed`, include it in your report. `-CheckOnly` only reports the pending transaction and never changes installed files. Preserve the transaction and backups if recovery reports damaged evidence.
 
 For fixes to common problems, see [Troubleshooting](Troubleshooting).
+
+---
+
+[Previous: Input Lag](Input-Lag) | [Home](Home) | [Next: Windows Defender](Windows-Defender)

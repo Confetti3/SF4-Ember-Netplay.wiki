@@ -1,8 +1,16 @@
 ![Steam Deck](images/banner-Steam-Deck.svg)
 
-> [!NOTE]
-> **Coming soon ([PR #90](https://github.com/Confetti3/SF4-Ember-Netplay/pull/90), [PR #108](https://github.com/Confetti3/SF4-Ember-Netplay/pull/108), [PR #133](https://github.com/Confetti3/SF4-Ember-Netplay/pull/133))**: this page describes a change that is not in the Nightly build yet.
+<details>
+<summary><b>On this page</b></summary>
 
+- [Before installing](#before-installing)
+- [Install](#install)
+- [Updating](#updating)
+- [Uninstalling](#uninstalling)
+- [Logs](#logs)
+- [Troubleshooting](#troubleshooting)
+
+</details>
 
 Ember runs on a Steam Deck through the game's own Proton. Installing adds an **SF4 Ember Netplay** tile to the Steam library, under Non-Steam, that starts the game with Ember, in Desktop Mode and in Game Mode. Ultra Street Fighter IV's own tile still starts the plain game. This was tested on a Steam Deck with SteamOS 3.8 and Proton 11.0. Online matches from a Deck, games on an SD card and other Linux systems have not been tested yet; on other Linux systems, follow the [Linux guide](Linux) by hand.
 
@@ -13,7 +21,6 @@ Start Ultra Street Fighter IV once from Steam, wait for the main menu, then quit
 ## Install
 
 1. Switch to Desktop Mode (Steam button > Power > Switch to Desktop).
-
 2. In the browser, open the [Steam Deck installer release](https://github.com/Confetti3/SF4-Ember-Netplay-Nightly/releases/tag/steamdeck) and click **install-ember.desktop** under Assets, or download [install-ember.desktop](https://github.com/Confetti3/SF4-Ember-Netplay-Nightly/releases/download/steamdeck/install-ember.desktop) directly.
 
    ![The Steam Deck installer release page with install-ember.desktop under Assets](images/steamdeck-1-download.png)
@@ -53,33 +60,13 @@ Ember's settings and logs are in the game's Proton folder; [Saving logs](Saving-
 ## Troubleshooting
 
 - **First start stops at the license or the shader download:** quit and press **Play** again.
-
 - **Nothing seems to happen after Play in Desktop Mode:** the game window can open behind Steam's window; click the game in the taskbar. Game Mode always shows it full screen.
-
 - **"Quit USF4 first.":** close the game, then run the installer again.
-
 - **"Steam did not close":** quit Steam yourself, run the installer again, then start Steam.
-
 - **SF4 Ember Netplay starts the game without Ember:** check that USF4's **Launch Options** still has the quoted `.../Ember/steam-launch.sh` before `%command%`, or run the installer again.
 
 For everything else, see [Troubleshooting](Troubleshooting).
 
-Ember runs on a Steam Deck through the game's own Proton. Installing adds an **SF4 Ember Netplay** tile to the Steam library, under Non-Steam, that starts the game with Ember, in Desktop Mode and in Game Mode. Ultra Street Fighter IV's own tile still starts the plain game. This was tested on a Steam Deck with SteamOS 3.8 and Proton 11.0. Online matches from a Deck, games on an SD card and other Linux systems have not been tested yet.
+---
 
-## Typing without a keyboard
-
-Hold the Steam button and press X to show the on-screen keyboard, for your player name, invitations, chat and passphrases. With an external controller, hold the Guide button and press X on an Xbox-style pad, or hold the PS button and press Square on a PlayStation pad.
-
-## Ember ID passphrase
-
-Rooms work without an Ember ID. You need one for tournaments and to connect Discord, under **Online play > Ember ID**. Wine and Proton cannot use Windows' own key protection, so on the Deck a passphrase protects your Ember ID instead:
-
-1. Type a passphrase in **Passphrase for this PC**, then the same one in **Repeat passphrase**.
-
-2. Choose **Create Ember ID**.
-
-3. Each time the game starts, Ember asks for the passphrase once. Enter it under **Unlock**.
-
-Keep the passphrase somewhere safe. A backup of your Ember ID can restore it with a new passphrase if you forget it.
-
-- **Ember asks for a passphrase every time the game starts:** this is expected under Proton; see [Ember ID passphrase](#ember-id-passphrase).
+[Previous: Install](Install) | [Home](Home) | [Next: Linux](Linux)
